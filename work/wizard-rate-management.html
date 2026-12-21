@@ -165,6 +165,17 @@
   @media (max-width: 767px) {
     .t-meta { font-size: 16px; line-height: 24px; }
   }
+  /* Tooltip de término (definición al pasar el ratón; en móvil se muestra la tarjeta) */
+  .reveal:has(.ff-term) { position: relative; z-index: 20; }
+  .ff-term { position: relative; color: rgb(var(--c-ink)); text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 4px; cursor: help; outline: none; }
+  .ff-tip { display: none; }
+  @media (min-width: 768px) {
+    .ff-tip { display: block; position: absolute; left: 0; top: calc(100% + 10px); z-index: 30; width: 360px; padding: 16px 18px; white-space: normal; border-radius: 12px; border: 1px solid rgb(var(--c-ink) / .15); background: rgb(var(--c-paper)); box-shadow: 0 12px 32px rgb(0 0 0 / .12); font-size: 16px; line-height: 24px; color: rgb(var(--c-ink) / .85); text-decoration: none; cursor: default; opacity: 0; isolation: isolate; transform: translateY(-4px); pointer-events: none; transition: opacity .2s ease, transform .2s ease; }
+    .ff-tip-h { display: block; font-weight: 600; color: rgb(var(--c-ink)); margin-bottom: 4px; }
+    .ff-term:hover .ff-tip, .ff-term:focus .ff-tip { opacity: 1; transform: none; pointer-events: auto; }
+  }
+  .ff-tip-h { display: none; }
+  @media (min-width: 768px) { .ff-tip-h { display: block; } }
 </style>
 </head>
 
@@ -230,7 +241,7 @@
       </h1>
 
       <p class="reveal is-visible mt-6 t-h4 text-slate" data-i18n="hero.subtitle">
-        Diseño de un wizard para gestionar de forma masiva las tarifas de compraventa entre transportistas y shippers, sobre bases de datos de millones de registros.
+        Permitir a nuestros usuarios seleccionar archivos de tarifas complejos, subirlos y revisarlos antes de añadirlos a nuestro sistema de gestión de tarifas.
       </p>
 
       <div class="reveal is-visible mt-8 sm:mt-12 pt-0 sm:pt-8 grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-6 sm:gap-8">
@@ -240,7 +251,7 @@
         </div>
         <div>
           <p class="t-s-m uppercase tracking-[2px] text-slate mb-1 sm:mb-2" data-i18n="hero.client.label">Usuario</p>
-          <p class="t-h5 t-meta text-ink" data-i18n="hero.client.value">Transportistas</p>
+          <p class="t-h5 t-meta text-ink" data-i18n="hero.client.value"><span class="ff-term" tabindex="0">Freight Forwarders<span class="ff-tip" role="tooltip"><span class="ff-tip-h">Freight forwarders</span>Empresas de logística que organizan los envíos de importadores y exportadores. En Freightos comparan y reservan tarifas aéreas y marítimas, gestionan cotizaciones y reservas y siguen los envíos de sus clientes.</span></span></p>
         </div>
         <div>
           <p class="t-s-m uppercase tracking-[2px] text-slate mb-1 sm:mb-2" data-i18n="hero.year.label">Año</p>
@@ -404,7 +415,7 @@
 
       <div class="reveal mb-10 md:mb-16">
         <p class="t-p text-slate" data-i18n="s04.p1">
-          En vez de seguir dependiendo de archivos de Excel sueltos, diseñamos un wizard paso a paso que guía al usuario desde la carga del archivo hasta la validación y confirmación de los cambios, detectando errores automáticamente antes de que lleguen a producción. A pesar de no haber podido testear la propuesta con usuarios reales, el resultado fue bastante óptimo: nuestros transportistas quedaron conformes con la nueva funcionalidad y destacaron que la interfaz se veía mucho más limpia, y que el proceso podía ser más íntimo entre el usuario y la plataforma, en vez de tener que pasar por una revisión del soporte interno de la empresa.
+          En vez de seguir dependiendo de archivos de Excel sueltos, diseñamos un wizard paso a paso que guía al usuario desde la carga del archivo hasta la validación y confirmación de los cambios, detectando errores automáticamente antes de que lleguen a producción. A pesar de no haber podido testear la propuesta con usuarios reales, el resultado fue bastante óptimo: nuestros freight forwarders quedaron conformes con la nueva funcionalidad y destacaron que la interfaz se veía mucho más limpia, y que el proceso podía ser más íntimo entre el usuario y la plataforma, en vez de tener que pasar por una revisión del soporte interno de la empresa.
         </p>
       </div>
 
@@ -543,11 +554,11 @@
         'meta.description': 'Caso de estudio: gestor masivo de datos de Excel con millones de registros de tarifas entre transportistas y shippers.',
         'breadcrumb.back': '← Todos los proyectos',
         'hero.title': 'Asistente de Gestión de Tarifas',
-        'hero.subtitle': 'Diseño de un wizard para gestionar de forma masiva las tarifas de compraventa entre transportistas y shippers, sobre bases de datos de millones de registros.',
+        'hero.subtitle': 'Permitir a nuestros usuarios seleccionar archivos de tarifas complejos, subirlos y revisarlos antes de añadirlos a nuestro sistema de gestión de tarifas.',
         'hero.role.label': 'Rol',
         'hero.role.value': 'Product Designer',
         'hero.client.label': 'Usuario',
-        'hero.client.value': 'Transportistas',
+        'hero.client.value': `<span class="ff-term" tabindex="0">Freight Forwarders<span class="ff-tip" role="tooltip"><span class="ff-tip-h">Freight forwarders</span>Empresas de logística que organizan los envíos de importadores y exportadores. En Freightos comparan y reservan tarifas aéreas y marítimas, gestionan cotizaciones y reservas y siguen los envíos de sus clientes.</span></span>`,
         'hero.year.label': 'Año',
         'hero.year.value': '2024',
         'hero.team.label': 'Equipo',
@@ -611,7 +622,7 @@
         's04.eyebrow': 'Solución',
         's04.heading': 'Un wizard guiado = mil dolores de cabeza menos',
         's04.label1': 'Enfoque',
-        's04.p1': 'En vez de seguir dependiendo de archivos de Excel sueltos, diseñamos un wizard paso a paso que guía al usuario desde la carga del archivo hasta la validación y confirmación de los cambios, detectando errores automáticamente antes de que lleguen a producción. A pesar de no haber podido testear la propuesta con usuarios reales, el resultado fue bastante óptimo: nuestros transportistas quedaron conformes con la nueva funcionalidad y destacaron que la interfaz se veía mucho más limpia, y que el proceso podía ser más íntimo entre el usuario y la plataforma, en vez de tener que pasar por una revisión del soporte interno de la empresa.',
+        's04.p1': 'En vez de seguir dependiendo de archivos de Excel sueltos, diseñamos un wizard paso a paso que guía al usuario desde la carga del archivo hasta la validación y confirmación de los cambios, detectando errores automáticamente antes de que lleguen a producción. A pesar de no haber podido testear la propuesta con usuarios reales, el resultado fue bastante óptimo: nuestros freight forwarders quedaron conformes con la nueva funcionalidad y destacaron que la interfaz se veía mucho más limpia, y que el proceso podía ser más íntimo entre el usuario y la plataforma, en vez de tener que pasar por una revisión del soporte interno de la empresa.',
         's04.label2': 'Funcionalidades<br class="hidden md:block"> entregadas',
         's04.feature1.title': 'Rediseño completo a nivel de precio, usuario e interfaz',
         's04.feature1.body': 'No tenía nada que ver con la versión anterior: se reformula toda la interfaz y las diferentes funcionalidades del sistema para garantizar que el proceso de subida de archivos sea el elemento central a nivel visual.',
@@ -644,11 +655,11 @@
         'meta.description': 'Case study: a bulk data manager for Excel files with millions of rate records between carriers and shippers.',
         'breadcrumb.back': '← All projects',
         'hero.title': 'Wizard for Rate Management',
-        'hero.subtitle': 'Designing a wizard to manage buy-sell rates between carriers and shippers in bulk, working on databases with millions of records.',
+        'hero.subtitle': 'Allow our users to select complex rate files, upload them and review them before adding them to our rate management system.',
         'hero.role.label': 'Role',
         'hero.role.value': 'Product Designer',
         'hero.client.label': 'User',
-        'hero.client.value': 'Carriers',
+        'hero.client.value': `<span class="ff-term" tabindex="0">Freight Forwarders<span class="ff-tip" role="tooltip"><span class="ff-tip-h">Freight forwarders</span>Logistics companies that organise shipments for importers and exporters. On Freightos they compare and book air and ocean rates, manage quotes and bookings, and track their customers’ shipments.</span></span>`,
         'hero.year.label': 'Year',
         'hero.year.value': '2024',
         'hero.team.label': 'Team',
@@ -712,7 +723,7 @@
         's04.eyebrow': 'Solution',
         's04.heading': 'A guided wizard = a thousand fewer headaches',
         's04.label1': 'Approach',
-        's04.p1': 'Instead of continuing to rely on loose Excel files, we designed a step-by-step wizard that guides the user from file upload through validation and confirmation of changes, automatically catching errors before they reach production. Even though we weren’t able to test the proposal with real users, the outcome was quite positive: our carriers were happy with the new feature and noted that the interface looked much cleaner, and that the process felt more direct between the user and the platform, instead of having to go through a review by the company’s internal support team.',
+        's04.p1': 'Instead of continuing to rely on loose Excel files, we designed a step-by-step wizard that guides the user from file upload through validation and confirmation of changes, automatically catching errors before they reach production. Even though we weren’t able to test the proposal with real users, the outcome was quite positive: our freight forwarders were happy with the new feature and noted that the interface looked much cleaner, and that the process felt more direct between the user and the platform, instead of having to go through a review by the company’s internal support team.',
         's04.label2': 'Features<br class="hidden md:block"> delivered',
         's04.feature1.title': 'Complete redesign at the pricing, user, and interface level',
         's04.feature1.body': 'It had nothing to do with the previous version: the entire interface and the system’s different features were reformulated to ensure the file upload process was the central visual element.',
