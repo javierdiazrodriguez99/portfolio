@@ -616,21 +616,6 @@
       </div>
 
       <div class="reveal mt-12 md:mt-20">
-        <h3 class="t-h4 t-medium mb-6" data-i18n="s04.trace.title">Trazabilidad: qué cubre y qué no</h3>
-        <div class="grid lg:grid-cols-2 gap-6 md:gap-8">
-          <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
-            <h4 class="t-h4 t-medium mb-3" data-i18n="s04.trace.file.label">A nivel de archivo</h4>
-            <p class="t-p text-slate" data-i18n="s04.trace.file.body">Cada archivo guarda su nombre, transportista, fechas de validez, fecha de subida, quién lo subió y su estado. La lista se puede buscar y filtrar por estado, y cada archivo se puede volver a abrir para editarlo.</p>
-          </div>
-          <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
-            <h4 class="t-h4 t-medium mb-3" data-i18n="s04.trace.rec.label">A nivel de registro</h4>
-            <!-- TODO: confirmar si existe un historial de cambios por tarifa (quién cambió qué valor y cuándo). Si existe, describirlo aquí. -->
-            <p class="t-p text-slate" data-i18n="s04.trace.rec.body">Lo que diseñé no incluía un historial de cambios por tarifa: quién cambió un valor concreto y cuándo. Es una de las primeras cosas que investigaría a continuación.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="reveal mt-12 md:mt-20">
         <h3 class="t-h4 t-medium mb-6" data-i18n="s04.map.title">Del problema a la solución</h3>
         <div class="border-b border-ink/10">
           <div class="grid sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-x-10 gap-y-1 py-5 border-t border-ink/10">
@@ -648,6 +633,15 @@
 <div class="grid sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-x-10 gap-y-1 py-5 border-t border-ink/10">
             <p class="t-h5 text-ink" data-i18n="s04.map4.p">Dependencia del soporte</p>
             <p class="t-p text-slate" data-i18n="s04.map4.s">El usuario corrige por su cuenta; la revisión manual queda como salida, no como paso obligatorio.</p>
+          </div>
+<div class="grid sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-x-10 gap-y-1 py-5 border-t border-ink/10">
+            <p class="t-h5 text-ink" data-i18n="s04.trace.file.label">Trazabilidad por archivo</p>
+            <p class="t-p text-slate" data-i18n="s04.trace.file.body">Cada archivo guarda su nombre, transportista, fechas de validez, fecha de subida, quién lo subió y su estado. La lista se puede buscar y filtrar por estado, y cada archivo se puede volver a abrir para editarlo.</p>
+          </div>
+<div class="grid sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-x-10 gap-y-1 py-5 border-t border-ink/10">
+            <p class="t-h5 text-ink" data-i18n="s04.trace.rec.label">Trazabilidad por registro</p>
+            <!-- TODO: confirmar si existe un historial de cambios por tarifa (quién cambió qué valor y cuándo). Si existe, describirlo aquí. -->
+            <p class="t-p text-slate" data-i18n="s04.trace.rec.body">Lo que diseñé no incluía un historial de cambios por tarifa: quién cambió un valor concreto y cuándo. Es una de las primeras cosas que investigaría a continuación.</p>
           </div>
         </div>
       </div>
@@ -931,10 +925,9 @@
         's04.step.5.title': "Confirmación",
         's04.step.5.body': "Cuando el usuario confirma, los datos se añaden al sistema y un aviso lo confirma. Después se pueden seguir editando desde la página de archivos.",
         's04.carousel.cap': "De izquierda a derecha: subida con instrucciones y plantilla, arrastrar y soltar sobre el Tariff Manager, revisión de datos, procesamiento en segundo plano y confirmación.",
-        's04.trace.title': "Trazabilidad: qué cubre y qué no",
-        's04.trace.file.label': "A nivel de archivo",
+        's04.trace.file.label': "Trazabilidad por archivo",
         's04.trace.file.body': "Cada archivo guarda su nombre, transportista, fechas de validez, fecha de subida, quién lo subió y su estado. La lista se puede buscar y filtrar por estado, y cada archivo se puede volver a abrir para editarlo.",
-        's04.trace.rec.label': "A nivel de registro",
+        's04.trace.rec.label': "Trazabilidad por registro",
         's04.trace.rec.body': "Lo que diseñé no incluía un historial de cambios por tarifa: quién cambió un valor concreto y cuándo. Es una de las primeras cosas que investigaría a continuación.",
         's04.map.title': "Del problema a la solución",
         's05.eyebrow': "Impacto",
@@ -1151,10 +1144,9 @@
         's04.step.5.title': "Confirmation",
         's04.step.5.body': "When the user confirms, the data is added to the system and a message confirms it. It can still be edited later from the files page.",
         's04.carousel.cap': "In order: upload with instructions and template, drag and drop onto the Tariff Manager, data review, background processing and confirmation.",
-        's04.trace.title': "Traceability: what it covers and what it doesn’t",
-        's04.trace.file.label': "File level",
+        's04.trace.file.label': "File-level traceability",
         's04.trace.file.body': "Each file keeps its name, carrier, validity dates, upload date, who uploaded it and its status. The list can be searched and filtered by status, and every file can be reopened for editing.",
-        's04.trace.rec.label': "Record level",
+        's04.trace.rec.label': "Record-level traceability",
         's04.trace.rec.body': "What I designed didn’t include a change history per rate: who changed a specific value, and when. It’s one of the first things I’d look into next.",
         's04.map.title': "From problem to solution",
         's05.eyebrow': "Impact",
