@@ -503,33 +503,43 @@
         
         <div class="reveal mt-10 md:mt-14">
           <h4 class="t-h4 t-medium mb-6" data-i18n="s03.pipe.label">Quién hace qué</h4>
-          <ol class="grid sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-6 gap-4">
-            <li class="rounded-2xl border border-ink/15 bg-paper p-5 flex flex-col gap-3">
-              <div class="flex items-center justify-between gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">1</span><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
-              <h4 class="t-h4 t-medium" data-i18n="s03.pipe.1.title">Archivo de entrada</h4>
-              <p class="t-p text-slate" data-i18n="s03.pipe.1.body">El usuario sube el Excel y elige el transportista.</p>
-            </li><li class="rounded-2xl border border-ink/15 bg-paper p-5 flex flex-col gap-3">
-              <div class="flex items-center justify-between gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">2</span><span class="inline-block rounded-full border border-ink/25 text-ink px-2.5 py-0.5 t-s" data-i18n="s03.pipe.system">Sistema</span></div>
-              <h4 class="t-h4 t-medium" data-i18n="s03.pipe.2.title">Análisis automático</h4>
-              <p class="t-p text-slate" data-i18n="s03.pipe.2.body">El sistema interpreta las pestañas, columnas y valores del archivo.</p>
-            </li><li class="rounded-2xl border border-ink/15 bg-paper p-5 flex flex-col gap-3">
-              <div class="flex items-center justify-between gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">3</span><span class="inline-block rounded-full border border-ink/25 text-ink px-2.5 py-0.5 t-s" data-i18n="s03.pipe.system">Sistema</span></div>
-              <h4 class="t-h4 t-medium" data-i18n="s03.pipe.3.title">Incidencia detectada</h4>
-              <p class="t-p text-slate" data-i18n="s03.pipe.3.body">Marca la fila y la celda donde hay un posible error.</p>
-            </li><li class="rounded-2xl border border-ink/15 bg-paper p-5 flex flex-col gap-3">
-              <div class="flex items-center justify-between gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">4</span><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
-              <h4 class="t-h4 t-medium" data-i18n="s03.pipe.4.title">Revisión</h4>
-              <p class="t-p text-slate" data-i18n="s03.pipe.4.body">El usuario filtra por errores y revisa cada caso.</p>
-            </li><li class="rounded-2xl border border-ink/15 bg-paper p-5 flex flex-col gap-3">
-              <div class="flex items-center justify-between gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">5</span><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
-              <h4 class="t-h4 t-medium" data-i18n="s03.pipe.5.title">Corrección</h4>
-              <p class="t-p text-slate" data-i18n="s03.pipe.5.body">Corrige en la propia tabla, en bloque o pide una revisión manual.</p>
-            </li><li class="rounded-2xl border border-ink/15 bg-paper p-5 flex flex-col gap-3">
-              <div class="flex items-center justify-between gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">6</span><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
-              <h4 class="t-h4 t-medium" data-i18n="s03.pipe.6.title">Datos validados</h4>
-              <p class="t-p text-slate" data-i18n="s03.pipe.6.body">El usuario confirma, y solo entonces los datos se añaden al sistema.</p>
-            </li>
-          </ol>
+          <div role="table" class="border-b border-ink/10">
+            <div role="row" class="hidden sm:grid sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 pb-3">
+              <p role="columnheader" class="t-s text-slate" data-i18n="s03.pipe.col1">Acción</p>
+              <p role="columnheader" class="t-s text-slate" data-i18n="s03.pipe.col2">Descripción</p>
+              <p role="columnheader" class="t-s text-slate" data-i18n="s03.pipe.col3">Usuario / Sistema</p>
+            </div>
+            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
+              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">1</span><span class="t-h4 t-medium" data-i18n="s03.pipe.1.title">Archivo de entrada</span></div>
+              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.1.body">El usuario sube el Excel y elige el transportista.</p>
+              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
+            </div>
+            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
+              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">2</span><span class="t-h4 t-medium" data-i18n="s03.pipe.2.title">Análisis automático</span></div>
+              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.2.body">El sistema interpreta las pestañas, columnas y valores del archivo.</p>
+              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full border border-ink/25 text-ink px-2.5 py-0.5 t-s" data-i18n="s03.pipe.system">Sistema</span></div>
+            </div>
+            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
+              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">3</span><span class="t-h4 t-medium" data-i18n="s03.pipe.3.title">Incidencia detectada</span></div>
+              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.3.body">Marca la fila y la celda donde hay un posible error.</p>
+              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full border border-ink/25 text-ink px-2.5 py-0.5 t-s" data-i18n="s03.pipe.system">Sistema</span></div>
+            </div>
+            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
+              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">4</span><span class="t-h4 t-medium" data-i18n="s03.pipe.4.title">Revisión</span></div>
+              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.4.body">El usuario filtra por errores y revisa cada caso.</p>
+              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
+            </div>
+            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
+              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">5</span><span class="t-h4 t-medium" data-i18n="s03.pipe.5.title">Corrección</span></div>
+              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.5.body">Corrige en la propia tabla, en bloque o pide una revisión manual.</p>
+              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
+            </div>
+            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
+              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">6</span><span class="t-h4 t-medium" data-i18n="s03.pipe.6.title">Datos validados</span></div>
+              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.6.body">El usuario confirma, y solo entonces los datos se añaden al sistema.</p>
+              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
+            </div>
+          </div>
           <!-- TODO: concretar qué tipos de error detecta el análisis (formatos, valores vacíos, transportista desconocido, columnas no reconocidas…) y cómo se decide qué es un error. -->
           <p class="t-s text-slate mt-4" data-i18n="s03.pipe.note">Mi trabajo no fue el modelo de análisis, sino cómo se presentan sus resultados y qué puede hacer el usuario con ellos.</p>
         </div>
@@ -892,6 +902,9 @@
         's03.d4.decision': "Marqué los errores en la celda para corregirlos allí mismo, con un filtro «Mostrar solo errores» y la opción de pedir una revisión manual.",
         's03.d4.why': "Exigir perfección devolvía el trabajo al soporte. Así el usuario resuelve la mayoría de casos solo y tiene una salida para el resto.",
         's03.d4.title': "Errores que se ven, pero no bloquean",
+        's03.pipe.col1': "Acción",
+        's03.pipe.col2': "Descripción",
+        's03.pipe.col3': "Usuario / Sistema",
         's03.pipe.user': "Usuario",
         's03.pipe.system': "Sistema",
         's03.pipe.1.title': "Archivo de entrada",
@@ -1124,6 +1137,9 @@
         's03.d4.decision': "I marked errors on the cell so they could be fixed right there, with a “Show only errors” filter and the option to request a manual review.",
         's03.d4.why': "Demanding perfection pushed the work back to support. This way users solve most cases on their own and have a way out for the rest.",
         's03.d4.title': "Errors that are visible, but don’t block",
+        's03.pipe.col1': "Action",
+        's03.pipe.col2': "Description",
+        's03.pipe.col3': "User / System",
         's03.pipe.user': "User",
         's03.pipe.system': "System",
         's03.pipe.1.title': "Input file",
