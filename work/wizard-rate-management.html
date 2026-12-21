@@ -616,36 +616,6 @@
       </div>
 
       <div class="reveal mt-12 md:mt-20">
-        <h3 class="t-h4 t-medium mb-6" data-i18n="s04.beyond.title">Más allá del camino feliz</h3>
-        <p class="t-p text-slate mb-6" data-i18n="s04.beyond.p">Un archivo de miles de filas rara vez llega perfecto. Diseñé también lo que pasa cuando algo va mal.</p>
-        <div class="grid lg:grid-cols-2 gap-6 md:gap-8">
-          <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
-            <h4 class="t-h4 t-medium mb-2" data-i18n="s04.states.title">Estados del archivo</h4>
-            <ul><li class="py-4 border-t border-ink/10">
-              <p class="t-h5 text-ink mb-1" data-i18n="s04.state1.title">Completado</p>
-              <p class="t-p text-slate" data-i18n="s04.state1.body">El archivo se ha procesado y sus tarifas están en el sistema.</p>
-            </li>
-<li class="py-4 border-t border-ink/10">
-              <p class="t-h5 text-ink mb-1" data-i18n="s04.state2.title">Pendiente</p>
-              <p class="t-p text-slate" data-i18n="s04.state2.body">El archivo se está procesando o espera a que el usuario lo revise.</p>
-            </li>
-<li class="py-4 border-t border-ink/10">
-              <p class="t-h5 text-ink mb-1" data-i18n="s04.state3.title">Necesita atención</p>
-              <p class="t-p text-slate" data-i18n="s04.state3.body">Hay algo que el usuario tiene que revisar antes de completarlo.</p>
-            </li></ul>
-          </div>
-          <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
-            <h4 class="t-h4 t-medium mb-5" data-i18n="s04.fails.title">Escenarios de error previstos</h4>
-            <ul class="t-p text-slate list-disc pl-5 space-y-2"><li data-i18n="s04.fails.1">Archivo demasiado grande.</li>
-<li data-i18n="s04.fails.2">Varios archivos a la vez.</li>
-<li data-i18n="s04.fails.3">Error de lectura desconocido.</li>
-<li data-i18n="s04.fails.4">Columna que el sistema no reconoce.</li>
-<li data-i18n="s04.fails.5">Salir del proceso a mitad de la revisión.</li></ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="reveal mt-12 md:mt-20">
         <h3 class="t-h4 t-medium mb-6" data-i18n="s04.trace.title">Trazabilidad: qué cubre y qué no</h3>
         <div class="grid lg:grid-cols-2 gap-6 md:gap-8">
           <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
@@ -934,12 +904,6 @@
         's03.oos.5': "Importar tarifas desde otras herramientas mediante API.",
         's03.eyebrow': "Decisiones de diseño",
         's03.heading': "Cinco decisiones que dieron forma al flujo",
-        's04.state1.title': "Completado",
-        's04.state1.body': "El archivo se ha procesado y sus tarifas están en el sistema.",
-        's04.state2.title': "Pendiente",
-        's04.state2.body': "El archivo se está procesando o espera a que el usuario lo revise.",
-        's04.state3.title': "Necesita atención",
-        's04.state3.body': "Hay algo que el usuario tiene que revisar antes de completarlo.",
         's04.map1.p': "Errores silenciosos",
         's04.map1.s': "Errores señalados fila a fila antes de subir, con filtro para ver solo los que fallan.",
         's04.map2.p': "Sin visibilidad",
@@ -967,15 +931,6 @@
         's04.step.5.title': "Confirmación",
         's04.step.5.body': "Cuando el usuario confirma, los datos se añaden al sistema y un aviso lo confirma. Después se pueden seguir editando desde la página de archivos.",
         's04.carousel.cap': "De izquierda a derecha: subida con instrucciones y plantilla, arrastrar y soltar sobre el Tariff Manager, revisión de datos, procesamiento en segundo plano y confirmación.",
-        's04.beyond.title': "Más allá del camino feliz",
-        's04.beyond.p': "Un archivo de miles de filas rara vez llega perfecto. Diseñé también lo que pasa cuando algo va mal.",
-        's04.states.title': "Estados del archivo",
-        's04.fails.title': "Escenarios de error previstos",
-        's04.fails.1': "Archivo demasiado grande.",
-        's04.fails.2': "Varios archivos a la vez.",
-        's04.fails.3': "Error de lectura desconocido.",
-        's04.fails.4': "Columna que el sistema no reconoce.",
-        's04.fails.5': "Salir del proceso a mitad de la revisión.",
         's04.trace.title': "Trazabilidad: qué cubre y qué no",
         's04.trace.file.label': "A nivel de archivo",
         's04.trace.file.body': "Cada archivo guarda su nombre, transportista, fechas de validez, fecha de subida, quién lo subió y su estado. La lista se puede buscar y filtrar por estado, y cada archivo se puede volver a abrir para editarlo.",
@@ -1169,12 +1124,6 @@
         's03.oos.5': "Importing rates from other tools via API.",
         's03.eyebrow': "Design decisions",
         's03.heading': "Five decisions that shaped the flow",
-        's04.state1.title': "Completed",
-        's04.state1.body': "The file has been processed and its rates are in the system.",
-        's04.state2.title': "Pending",
-        's04.state2.body': "The file is processing or waiting for the user to review it.",
-        's04.state3.title': "Needs attention",
-        's04.state3.body': "There is something the user needs to review before completing it.",
         's04.map1.p': "Silent errors",
         's04.map1.s': "Errors flagged row by row before uploading, with a filter to see only the failing ones.",
         's04.map2.p': "No visibility",
@@ -1202,15 +1151,6 @@
         's04.step.5.title': "Confirmation",
         's04.step.5.body': "When the user confirms, the data is added to the system and a message confirms it. It can still be edited later from the files page.",
         's04.carousel.cap': "In order: upload with instructions and template, drag and drop onto the Tariff Manager, data review, background processing and confirmation.",
-        's04.beyond.title': "Beyond the happy path",
-        's04.beyond.p': "A file with thousands of rows rarely arrives perfect. I also designed what happens when something goes wrong.",
-        's04.states.title': "File statuses",
-        's04.fails.title': "Error scenarios covered",
-        's04.fails.1': "File too large.",
-        's04.fails.2': "Several files at once.",
-        's04.fails.3': "Unknown reading error.",
-        's04.fails.4': "Column the system doesn’t recognise.",
-        's04.fails.5': "Leaving the process halfway through the review.",
         's04.trace.title': "Traceability: what it covers and what it doesn’t",
         's04.trace.file.label': "File level",
         's04.trace.file.body': "Each file keeps its name, carrier, validity dates, upload date, who uploaded it and its status. The list can be searched and filtered by status, and every file can be reopened for editing.",
