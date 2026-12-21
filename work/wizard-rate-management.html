@@ -1122,6 +1122,7 @@
       if (!dots.length) return;
 
       const autoplayMs = 5000;
+      const autoplayEnabled = false; // Sin avance automático: solo cambia con flechas, puntos o swipe
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       let index = 0;
       let timer = null;
@@ -1137,7 +1138,7 @@
       }
 
       function startAutoplay() {
-        if (reducedMotion || !hasEnteredView) return;
+        if (!autoplayEnabled || reducedMotion || !hasEnteredView) return;
         stopAutoplay();
         timer = setInterval(() => goTo(index + 1), autoplayMs);
       }
