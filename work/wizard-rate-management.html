@@ -560,7 +560,33 @@
     <section class="max-w-[1680px] mx-auto px-6 sm:px-16 py-12 md:py-20" id="s04">
       <h2 class="reveal t-h2 mb-4 md:mb-6"><span class="text-latte-dark mr-3 md:mr-4" aria-hidden="true">04</span><span data-i18n="s04.heading">El recorrido completo de un archivo</span></h2>
 
-      <div class="reveal mb-10 md:mb-14">
+      <div id="upload-carousel" class="reveal group relative aspect-[4/3] sm:aspect-[16/10] rounded-2xl overflow-hidden bg-[#FAFAFA] border border-ink/[0.06]">
+        <div id="upload-carousel-track" class="flex h-full transition-transform duration-500 ease-out">
+          <img src="wizard-rate-management-upload-1.png" loading="lazy" data-i18n="s04.carousel.alt1" data-i18n-attr="alt" alt="Pantalla de subida con zona para arrastrar el archivo e instrucciones paso a paso" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
+<img src="wizard-rate-management-upload-2.png" loading="lazy" data-i18n="s04.carousel.alt2" data-i18n-attr="alt" alt="Archivo arrastrado directamente sobre el Tariff Manager" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
+<img src="wizard-rate-management-upload-3.png" loading="lazy" data-i18n="s04.carousel.alt3" data-i18n-attr="alt" alt="Pantalla de revisión de datos antes de confirmar la subida" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
+<img src="wizard-rate-management-upload-4.png" loading="lazy" data-i18n="s04.carousel.alt4" data-i18n-attr="alt" alt="Banner de progreso de la subida mientras el usuario sigue navegando" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
+<img src="wizard-rate-management-upload-5.png" loading="lazy" data-i18n="s04.carousel.alt5" data-i18n-attr="alt" alt="Aviso de confirmación de que el archivo se ha subido correctamente" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
+        </div>
+
+        <button type="button" id="upload-carousel-prev" data-i18n="carousel.prevAria" data-i18n-attr="aria-label" aria-label="Imagen anterior" class="focus-ring absolute top-1/2 left-4 -translate-y-1/2 w-9 h-9 hidden sm:flex items-center justify-center rounded-full bg-paper/90 backdrop-blur-sm text-ink hover:bg-paper transition-opacity opacity-0 group-hover:opacity-100 focus-visible:opacity-100 shadow-sm">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button type="button" id="upload-carousel-next" data-i18n="carousel.nextAria" data-i18n-attr="aria-label" aria-label="Imagen siguiente" class="focus-ring absolute top-1/2 right-4 -translate-y-1/2 w-9 h-9 hidden sm:flex items-center justify-center rounded-full bg-paper/90 backdrop-blur-sm text-ink hover:bg-paper transition-opacity opacity-0 group-hover:opacity-100 focus-visible:opacity-100 shadow-sm">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+
+        <div class="absolute bottom-4 inset-x-0 hidden sm:flex items-center justify-center gap-2">
+          <button type="button" class="upload-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink transition-colors" data-index="0" aria-label="Ir a la imagen 1"></button>
+<button type="button" class="upload-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink/25 transition-colors" data-index="1" aria-label="Ir a la imagen 2"></button>
+<button type="button" class="upload-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink/25 transition-colors" data-index="2" aria-label="Ir a la imagen 3"></button>
+<button type="button" class="upload-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink/25 transition-colors" data-index="3" aria-label="Ir a la imagen 4"></button>
+<button type="button" class="upload-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink/25 transition-colors" data-index="4" aria-label="Ir a la imagen 5"></button>
+        </div>
+      </div>
+      <p class="reveal t-s text-slate mt-3" data-i18n="s04.carousel.cap">De izquierda a derecha: subida con instrucciones y plantilla, arrastrar y soltar sobre el Tariff Manager, revisión de datos, procesamiento en segundo plano y confirmación.</p>
+
+      <div class="reveal mt-12 md:mt-16">
         <h3 class="t-h4 t-medium mb-6" data-i18n="s04.journey.label">Carga de archivos</h3>
         <div class="border-b border-ink/10"><div class="grid grid-cols-[auto_minmax(0,1fr)] md:grid-cols-[auto_minmax(0,1fr)_minmax(0,2fr)] gap-x-5 md:gap-x-10 gap-y-2 py-6 md:py-8 border-t border-ink/10">
             <span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">1</span>
@@ -588,32 +614,6 @@
             <p class="t-p text-slate col-start-2 md:col-start-auto" data-i18n="s04.step.5.body">Cuando el usuario confirma, los datos se añaden al sistema y un aviso lo confirma. Después se pueden seguir editando desde la página de archivos.</p>
           </div></div>
       </div>
-
-      <div id="upload-carousel" class="reveal group relative aspect-[4/3] sm:aspect-[16/10] rounded-2xl overflow-hidden bg-[#FAFAFA] border border-ink/[0.06]">
-        <div id="upload-carousel-track" class="flex h-full transition-transform duration-500 ease-out">
-          <img src="wizard-rate-management-upload-1.png" loading="lazy" data-i18n="s04.carousel.alt1" data-i18n-attr="alt" alt="Pantalla de subida con zona para arrastrar el archivo e instrucciones paso a paso" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
-<img src="wizard-rate-management-upload-2.png" loading="lazy" data-i18n="s04.carousel.alt2" data-i18n-attr="alt" alt="Archivo arrastrado directamente sobre el Tariff Manager" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
-<img src="wizard-rate-management-upload-3.png" loading="lazy" data-i18n="s04.carousel.alt3" data-i18n-attr="alt" alt="Pantalla de revisión de datos antes de confirmar la subida" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
-<img src="wizard-rate-management-upload-4.png" loading="lazy" data-i18n="s04.carousel.alt4" data-i18n-attr="alt" alt="Banner de progreso de la subida mientras el usuario sigue navegando" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
-<img src="wizard-rate-management-upload-5.png" loading="lazy" data-i18n="s04.carousel.alt5" data-i18n-attr="alt" alt="Aviso de confirmación de que el archivo se ha subido correctamente" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
-        </div>
-
-        <button type="button" id="upload-carousel-prev" data-i18n="carousel.prevAria" data-i18n-attr="aria-label" aria-label="Imagen anterior" class="focus-ring absolute top-1/2 left-4 -translate-y-1/2 w-9 h-9 hidden sm:flex items-center justify-center rounded-full bg-paper/90 backdrop-blur-sm text-ink hover:bg-paper transition-opacity opacity-0 group-hover:opacity-100 focus-visible:opacity-100 shadow-sm">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-        </button>
-        <button type="button" id="upload-carousel-next" data-i18n="carousel.nextAria" data-i18n-attr="aria-label" aria-label="Imagen siguiente" class="focus-ring absolute top-1/2 right-4 -translate-y-1/2 w-9 h-9 hidden sm:flex items-center justify-center rounded-full bg-paper/90 backdrop-blur-sm text-ink hover:bg-paper transition-opacity opacity-0 group-hover:opacity-100 focus-visible:opacity-100 shadow-sm">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-        </button>
-
-        <div class="absolute bottom-4 inset-x-0 hidden sm:flex items-center justify-center gap-2">
-          <button type="button" class="upload-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink transition-colors" data-index="0" aria-label="Ir a la imagen 1"></button>
-<button type="button" class="upload-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink/25 transition-colors" data-index="1" aria-label="Ir a la imagen 2"></button>
-<button type="button" class="upload-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink/25 transition-colors" data-index="2" aria-label="Ir a la imagen 3"></button>
-<button type="button" class="upload-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink/25 transition-colors" data-index="3" aria-label="Ir a la imagen 4"></button>
-<button type="button" class="upload-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink/25 transition-colors" data-index="4" aria-label="Ir a la imagen 5"></button>
-        </div>
-      </div>
-      <p class="reveal t-s text-slate mt-3" data-i18n="s04.carousel.cap">De izquierda a derecha: subida con instrucciones y plantilla, arrastrar y soltar sobre el Tariff Manager, revisión de datos, procesamiento en segundo plano y confirmación.</p>
 
       <div class="reveal mt-12 md:mt-20">
         <h3 class="t-h4 t-medium mb-6" data-i18n="s04.beyond.title">Más allá del camino feliz</h3>
