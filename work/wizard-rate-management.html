@@ -177,17 +177,25 @@
   .ff-tip-h { display: none; }
   @media (min-width: 768px) { .ff-tip-h { display: block; } }
   /* ===== Animación del flujo del wizard ===== */
-  .wzf-scene { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s ease; }
+  .wzf-stage { position: absolute; inset: 0; transform-origin: 50% 50%; will-change: transform; }
+  .wzf-scene { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .35s ease; }
   .wzf-scene.is-on { opacity: 1; }
-  .wzf-wash { position: absolute; inset: 0; background: rgb(255 255 255 / .55); opacity: 0; transition: opacity .4s ease; pointer-events: none; }
-  .wzf-drop { position: absolute; left: 37.56%; top: 38.72%; width: 24.93%; height: auto; opacity: 0; transform: translate(-6%, 10%) scale(.96); transition: opacity .45s ease, transform .6s cubic-bezier(.22, 1, .36, 1); pointer-events: none; filter: drop-shadow(0 8px 24px rgb(0 0 0 / .12)); }
-  #wz-flow.is-dropping .wzf-wash, #wz-flow.is-dropping .wzf-drop { opacity: 1; }
-  #wz-flow.is-dropping .wzf-drop { transform: none; }
+  .wzf-wash { position: absolute; inset: 0; background: rgb(255 255 255 / .6); opacity: 0; transition: opacity .35s ease; pointer-events: none; }
+  .wzf-card { position: absolute; left: 41.58%; top: 38.72%; width: 20.86%; height: auto; opacity: 0; transform: scale(.94); transition: opacity .35s ease, transform .5s cubic-bezier(.22, 1, .36, 1); pointer-events: none; }
+  #wz-flow.is-dragging .wzf-wash, #wz-flow.is-dragging .wzf-card { opacity: 1; transform: none; }
+  #wz-flow.is-hot .wzf-card { transform: scale(1.03); }
+  .wzf-file { position: absolute; left: 0; top: 0; width: 9.5%; height: auto; opacity: 0; transform: translate(-50%, -35%) rotate(-6deg); transition: opacity .25s ease; pointer-events: none; filter: drop-shadow(0 10px 18px rgb(0 0 0 / .18)); }
+  .wzf-file.is-on { opacity: .95; }
+  .wzf-cursor { position: absolute; left: 0; top: 0; width: 2.1%; min-width: 12px; height: auto; pointer-events: none; transform-origin: 0 0; transition: transform .12s ease; filter: drop-shadow(0 2px 3px rgb(0 0 0 / .3)); }
+  .wzf-cursor.is-down { transform: scale(.82); }
+  .wzf-ripple { position: absolute; width: 5%; aspect-ratio: 1; margin: -2.5% 0 0 -2.5%; border-radius: 50%; background: rgb(32 117 189 / .25); border: 2px solid rgb(32 117 189 / .55); opacity: 0; transform: scale(.2); pointer-events: none; }
+  .wzf-ripple.is-on { animation: wzf-ripple .55s ease-out; }
+  @keyframes wzf-ripple { 0% { opacity: 1; transform: scale(.2); } 100% { opacity: 0; transform: scale(1); } }
   .wzf-bar { display: block; height: 2px; border-radius: 2px; background: rgb(var(--c-ink) / .12); overflow: hidden; }
   .wzf-fill { display: block; height: 100%; width: 0; background: rgb(var(--c-ink)); }
   .wzf-step { color: rgb(var(--c-slate)); transition: color .3s ease; }
   .wzf-step.is-active { color: rgb(var(--c-ink)); }
-  @media (prefers-reduced-motion: reduce) { .wzf-scene, .wzf-wash, .wzf-drop { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .wzf-scene, .wzf-wash, .wzf-card { transition: none; } .wzf-cursor, .wzf-file, .wzf-ripple { display: none; } }
 </style>
 </head>
 
@@ -433,14 +441,19 @@
 
       <div class="reveal mb-10 md:mb-16">
         <div id="wz-flow" class="relative aspect-[2400/1511] rounded-2xl overflow-hidden border border-ink/15 bg-[#F6F6F6]" role="img" data-i18n="s04.flow.aria" data-i18n-attr="aria-label" aria-label="Animación del flujo del wizard: subir y seleccionar el archivo, revisar los datos, añadirlo a la base de datos y editarlo después">
-          <img src="wizard-rate-management-flow-1.webp" alt="" aria-hidden="true" class="wzf-scene is-on" decoding="async">
-          <img src="wizard-rate-management-flow-2.webp" alt="" aria-hidden="true" class="wzf-scene" loading="lazy" decoding="async">
-          <img src="wizard-rate-management-flow-3.webp" alt="" aria-hidden="true" class="wzf-scene" loading="lazy" decoding="async">
-          <img src="wizard-rate-management-flow-4.webp" alt="" aria-hidden="true" class="wzf-scene" loading="lazy" decoding="async">
-          <img src="wizard-rate-management-flow-5.webp" alt="" aria-hidden="true" class="wzf-scene" loading="lazy" decoding="async">
-          <img src="wizard-rate-management-flow-6.webp" alt="" aria-hidden="true" class="wzf-scene" loading="lazy" decoding="async">
-          <span class="wzf-wash" aria-hidden="true"></span>
-          <img src="wizard-rate-management-flow-drop.png" alt="" aria-hidden="true" class="wzf-drop" decoding="async">
+          <div class="wzf-stage">
+            <img src="wizard-rate-management-flow-1.webp" alt="" aria-hidden="true" class="wzf-scene is-on" decoding="async">
+            <img src="wizard-rate-management-flow-2.webp" alt="" aria-hidden="true" class="wzf-scene" decoding="async">
+            <img src="wizard-rate-management-flow-3.webp" alt="" aria-hidden="true" class="wzf-scene" decoding="async">
+            <img src="wizard-rate-management-flow-4.webp" alt="" aria-hidden="true" class="wzf-scene" decoding="async">
+            <img src="wizard-rate-management-flow-5.webp" alt="" aria-hidden="true" class="wzf-scene" decoding="async">
+            <img src="wizard-rate-management-flow-6.webp" alt="" aria-hidden="true" class="wzf-scene" decoding="async">
+            <span class="wzf-wash" aria-hidden="true"></span>
+            <img src="wizard-rate-management-flow-card.png" alt="" aria-hidden="true" class="wzf-card" decoding="async">
+            <span class="wzf-ripple" aria-hidden="true"></span>
+            <img src="wizard-rate-management-flow-file.png" alt="" aria-hidden="true" class="wzf-file" decoding="async">
+            <svg class="wzf-cursor" viewBox="0 0 24 34" aria-hidden="true"><path d="M2 2v26.5l7-6.6 4.4 10.2 4.6-2-4.3-10H23L2 2z" fill="#fff" stroke="#111" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
         </div>
         <div id="wz-flow-steps" class="mt-5 grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-4">
           <button type="button" class="wzf-step focus-ring rounded text-left" data-step="0">
@@ -465,43 +478,31 @@
       <div class="reveal mb-10 md:mb-16">
         <p class="t-h6 text-slate mb-8" data-i18n="s03.label2">Carga de archivos</p>
 
-        <div class="flex flex-col gap-8 xl:flex-row md:items-stretch md:gap-0">
-          <div class="xl:flex-1 xl:pr-6">
-            <span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center mb-4">1</span>
-            <h3 class="t-h5 text-ink mb-2" data-i18n="s03.step1.title">Landing page de archivos</h3>
-            <p class="t-p text-slate" data-i18n="s03.step1.body">Una página donde se podían ver todas las tarifas y archivos que se habían subido al sistema. Si no existía ninguno, aparecía un empty state.</p>
+        <div class="border-b border-ink/10">
+          <div class="grid grid-cols-[auto_minmax(0,1fr)] md:grid-cols-[auto_minmax(0,1fr)_minmax(0,2fr)] gap-x-5 md:gap-x-10 gap-y-2 py-6 md:py-8 border-t border-ink/10">
+            <span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">1</span>
+            <h3 class="t-h5 text-ink pt-0.5" data-i18n="s03.step1.title">Landing page de archivos</h3>
+            <p class="t-p text-slate col-start-2 md:col-start-auto" data-i18n="s03.step1.body">Una página donde se podían ver todas las tarifas y archivos que se habían subido al sistema. Si no existía ninguno, aparecía un empty state.</p>
           </div>
-          <div class="hidden xl:flex items-start pt-3 text-ink/20 shrink-0">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          <div class="grid grid-cols-[auto_minmax(0,1fr)] md:grid-cols-[auto_minmax(0,1fr)_minmax(0,2fr)] gap-x-5 md:gap-x-10 gap-y-2 py-6 md:py-8 border-t border-ink/10">
+            <span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">2</span>
+            <h3 class="t-h5 text-ink pt-0.5" data-i18n="s03.step2.title">Subida del archivo</h3>
+            <p class="t-p text-slate col-start-2 md:col-start-auto" data-i18n="s03.step2.body">Dos formas de subirlo: haciendo clic en el botón de subir archivos, o arrastrándolo directamente a la pantalla.</p>
           </div>
-          <div class="xl:flex-1 xl:px-6">
-            <span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center mb-4">2</span>
-            <h3 class="t-h5 text-ink mb-2" data-i18n="s03.step2.title">Subida del archivo</h3>
-            <p class="t-p text-slate" data-i18n="s03.step2.body">Dos formas de subirlo: haciendo clic en el botón de subir archivos, o arrastrándolo directamente a la pantalla.</p>
+          <div class="grid grid-cols-[auto_minmax(0,1fr)] md:grid-cols-[auto_minmax(0,1fr)_minmax(0,2fr)] gap-x-5 md:gap-x-10 gap-y-2 py-6 md:py-8 border-t border-ink/10">
+            <span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">3</span>
+            <h3 class="t-h5 text-ink pt-0.5" data-i18n="s03.step3.title">Procesamiento en segundo plano</h3>
+            <p class="t-p text-slate col-start-2 md:col-start-auto" data-i18n="s03.step3.body">Al ser una fase beta, la carga era algo más lenta de lo habitual: el archivo se procesaba mientras el usuario seguía trabajando en otras páginas, y una notificación push avisaba cuando terminaba y había que revisarlo.</p>
           </div>
-          <div class="hidden xl:flex items-start pt-3 text-ink/20 shrink-0">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          <div class="grid grid-cols-[auto_minmax(0,1fr)] md:grid-cols-[auto_minmax(0,1fr)_minmax(0,2fr)] gap-x-5 md:gap-x-10 gap-y-2 py-6 md:py-8 border-t border-ink/10">
+            <span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">4</span>
+            <h3 class="t-h5 text-ink pt-0.5" data-i18n="s03.step4.title">Revisión con IA</h3>
+            <p class="t-p text-slate col-start-2 md:col-start-auto" data-i18n="s03.step4.body">En la página de revisión se visualizaba todo el contenido subido, y la IA identificaba errores o posibles confusiones al introducir los datos en el Excel — uno de los primeros proyectos donde empezamos a implementar IA, detectando errores mientras el archivo aún se estaba procesando.</p>
           </div>
-          <div class="xl:flex-1 xl:px-6">
-            <span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center mb-4">3</span>
-            <h3 class="t-h5 text-ink mb-2" data-i18n="s03.step3.title">Procesamiento en segundo plano</h3>
-            <p class="t-p text-slate" data-i18n="s03.step3.body">Al ser una fase beta, la carga era algo más lenta de lo habitual: el archivo se procesaba mientras el usuario seguía trabajando en otras páginas, y una notificación push avisaba cuando terminaba y había que revisarlo.</p>
-          </div>
-          <div class="hidden xl:flex items-start pt-3 text-ink/20 shrink-0">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-          </div>
-          <div class="xl:flex-1 xl:px-6">
-            <span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center mb-4">4</span>
-            <h3 class="t-h5 text-ink mb-2" data-i18n="s03.step4.title">Revisión con IA</h3>
-            <p class="t-p text-slate" data-i18n="s03.step4.body">En la página de revisión se visualizaba todo el contenido subido, y la IA identificaba errores o posibles confusiones al introducir los datos en el Excel — uno de los primeros proyectos donde empezamos a implementar IA, detectando errores mientras el archivo aún se estaba procesando.</p>
-          </div>
-          <div class="hidden xl:flex items-start pt-3 text-ink/20 shrink-0">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-          </div>
-          <div class="xl:flex-1 xl:pl-6">
-            <span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center mb-4">5</span>
-            <h3 class="t-h5 text-ink mb-2" data-i18n="s03.step5.title">Confirmación</h3>
-            <p class="t-p text-slate" data-i18n="s03.step5.body">Una vez revisados los errores, se completaba la subida y el archivo quedaba añadido correctamente al sistema.</p>
+          <div class="grid grid-cols-[auto_minmax(0,1fr)] md:grid-cols-[auto_minmax(0,1fr)_minmax(0,2fr)] gap-x-5 md:gap-x-10 gap-y-2 py-6 md:py-8 border-t border-ink/10">
+            <span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center">5</span>
+            <h3 class="t-h5 text-ink pt-0.5" data-i18n="s03.step5.title">Confirmación</h3>
+            <p class="t-p text-slate col-start-2 md:col-start-auto" data-i18n="s03.step5.body">Una vez revisados los errores, se completaba la subida y el archivo quedaba añadido correctamente al sistema.</p>
           </div>
         </div>
       </div>
@@ -1203,60 +1204,104 @@
     })();
   </script>
 <script>
-    // ===== Animación en bucle del flujo del wizard =====
+    // ===== Animación en bucle del flujo del wizard (cursor simulado) =====
     (function () {
       const root = document.getElementById('wz-flow');
       const stepsWrap = document.getElementById('wz-flow-steps');
       if (!root || !stepsWrap) return;
+      const stage = root.querySelector('.wzf-stage');
       const scenes = root.querySelectorAll('.wzf-scene');
+      const cursor = root.querySelector('.wzf-cursor');
+      const file = root.querySelector('.wzf-file');
+      const ripple = root.querySelector('.wzf-ripple');
       const steps = stepsWrap.querySelectorAll('.wzf-step');
       const fills = stepsWrap.querySelectorAll('.wzf-fill');
-      // Escena → paso (0: elegir archivo, 1: proveedor, 2: procesando, 3: check data, 4: completado, 5: editar)
+      // Cada escena: paso al que pertenece, duración y recorrido del ratón [ms, x%, y%, clic?]
       const timeline = [
-        { scene: 0, step: 0, dur: 2600, drop: 700 },
-        { scene: 1, step: 0, dur: 2400 },
-        { scene: 2, step: 0, dur: 2400 },
-        { scene: 3, step: 1, dur: 3400 },
-        { scene: 4, step: 2, dur: 2800 },
-        { scene: 5, step: 3, dur: 3200 },
+        { step: 0, dur: 3200, drag: [250, 2000], path: [[0, 80, 88], [1800, 52, 53], [2000, 52, 53, 1], [3200, 52, 55]] },
+        { step: 0, dur: 3000, path: [[0, 52, 55], [900, 50, 65], [1050, 50, 65, 1], [2000, 64.4, 74.3], [2200, 64.4, 74.3, 1], [3000, 64.4, 74.3]] },
+        { step: 0, dur: 2400, path: [[0, 64.4, 74.3], [1500, 32, 27], [2400, 33, 28]] },
+        { step: 1, dur: 4200, path: [[0, 33, 28], [1000, 23.6, 50], [1150, 23.6, 50, 1], [1700, 21.8, 53.6], [1850, 21.8, 53.6, 1], [3400, 93, 96.5], [3600, 93, 96.5, 1], [4200, 93, 96.5]] },
+        { step: 2, dur: 3000, path: [[0, 93, 96.5], [1500, 14.5, 40], [3000, 15, 40.5]] },
+        { step: 3, dur: 3800, path: [[0, 15, 40.5], [1000, 20, 55], [1150, 20, 55, 1], [2100, 76, 31], [2300, 76, 31, 1], [3300, 93.7, 92.4], [3500, 93.7, 92.4, 1], [3800, 93.7, 92.4]] },
       ];
       const stepStart = [], stepDur = [0, 0, 0, 0];
       let acc = 0;
-      timeline.forEach((t) => { if (stepStart[t.step] === undefined) stepStart[t.step] = acc; stepDur[t.step] += t.dur; t.start = acc; acc += t.dur; });
+      timeline.forEach((t, i) => { t.scene = i; if (stepStart[t.step] === undefined) stepStart[t.step] = acc; stepDur[t.step] += t.dur; t.start = acc; acc += t.dur; });
       const total = acc;
       const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      let elapsed = 0, last = null, visible = false, raf = null, current = -1;
+      const ease = (k) => (k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2);
+      let elapsed = 0, last = null, visible = false, raf = null, current = -1, lastClick = null;
+      let cam = { x: 50, y: 50 };
 
-      function render() {
+      function pointer(t, local) {
+        const p = t.path;
+        let i = 0;
+        while (i < p.length - 1 && local >= p[i + 1][0]) i++;
+        const a = p[i], b = p[Math.min(i + 1, p.length - 1)];
+        const k = b[0] === a[0] ? 1 : Math.min(1, Math.max(0, (local - a[0]) / (b[0] - a[0])));
+        return { x: a[1] + (b[1] - a[1]) * ease(k), y: a[2] + (b[2] - a[2]) * ease(k) };
+      }
+      function render(snap) {
         const t = timeline.find((x) => elapsed >= x.start && elapsed < x.start + x.dur) || timeline[timeline.length - 1];
-        const idx = timeline.indexOf(t);
-        if (idx !== current) {
-          scenes.forEach((s, i) => s.classList.toggle('is-on', i === t.scene));
-          current = idx;
+        const local = elapsed - t.start;
+        if (t.scene !== current) { scenes.forEach((s, i) => s.classList.toggle('is-on', i === t.scene)); current = t.scene; snap = true; }
+        const dragging = !!t.drag && local >= t.drag[0] && local < t.drag[1] + 600;
+        root.classList.toggle('is-dragging', dragging);
+        root.classList.toggle('is-hot', !!t.drag && local >= t.drag[1] - 500 && local < t.drag[1]);
+        const pos = pointer(t, local);
+        cursor.style.left = pos.x + '%';
+        cursor.style.top = pos.y + '%';
+        const holding = !!t.drag && local < t.drag[1];
+        file.classList.toggle('is-on', holding);
+        file.style.left = pos.x + '%';
+        file.style.top = pos.y + '%';
+        // Clics: el cursor se hunde y aparece una onda
+        const click = t.path.find((q) => q[3] && local >= q[0] && local < q[0] + 160);
+        cursor.classList.toggle('is-down', !!click);
+        const id = click ? t.scene + ':' + click[0] : null;
+        if (id && id !== lastClick) {
+          ripple.style.left = click[1] + '%';
+          ripple.style.top = click[2] + '%';
+          ripple.classList.remove('is-on'); void ripple.offsetWidth; ripple.classList.add('is-on');
         }
-        root.classList.toggle('is-dropping', t.drop !== undefined && elapsed - t.start >= t.drop);
+        lastClick = id || lastClick;
+        // Cámara: ligero zoom que sigue al ratón
+        const f = snap ? 1 : 0.06;
+        const tx = Math.min(80, Math.max(20, pos.x)), ty = Math.min(85, Math.max(15, pos.y));
+        cam.x += (tx - cam.x) * f;
+        cam.y += (ty - cam.y) * f;
+        stage.style.transformOrigin = cam.x + '% ' + cam.y + '%';
+        stage.style.transform = 'scale(1.12)';
         steps.forEach((b, i) => {
           b.classList.toggle('is-active', i === t.step);
-          let p = 0;
-          if (i < t.step) p = 1;
-          else if (i === t.step) p = reduce ? 1 : (elapsed - stepStart[i]) / stepDur[i];
+          let p = i < t.step ? 1 : i === t.step ? (elapsed - stepStart[i]) / stepDur[i] : 0;
           fills[i].style.width = (Math.min(1, Math.max(0, p)) * 100) + '%';
         });
       }
       function tick(now) {
-        if (last !== null) elapsed = (elapsed + (now - last)) % total;
+        if (last !== null) {
+          const prev = elapsed;
+          elapsed = (elapsed + Math.min(now - last, 100)) % total;
+          if (elapsed < prev) lastClick = null;
+        }
         last = now;
-        render();
+        render(false);
         raf = requestAnimationFrame(tick);
       }
       function play() { if (reduce || raf) return; last = null; raf = requestAnimationFrame(tick); }
       function pause() { if (raf) cancelAnimationFrame(raf); raf = null; }
 
       steps.forEach((b, i) => b.addEventListener('click', () => {
-        elapsed = i === 0 && reduce ? timeline[0].drop : stepStart[i];
-        render();
+        elapsed = stepStart[i]; lastClick = null;
+        if (reduce) { scenes.forEach((s, j) => s.classList.toggle('is-on', j === timeline.findIndex((t) => t.step === i))); steps.forEach((x, j) => { x.classList.toggle('is-active', j === i); fills[j].style.width = j <= i ? '100%' : '0%'; }); return; }
+        render(true);
       }));
 
+      if (reduce) {
+        steps[0].classList.add('is-active'); fills[0].style.width = '100%';
+        return;
+      }
       if ('IntersectionObserver' in window) {
         new IntersectionObserver((entries) => {
           visible = entries[0].isIntersecting;
@@ -1264,8 +1309,7 @@
         }, { threshold: 0.25 }).observe(root);
         document.addEventListener('visibilitychange', () => { document.hidden ? pause() : (visible && play()); });
       } else { play(); }
-      if (reduce) { elapsed = timeline[0].drop; render(); }
-      else render();
+      render(true);
     })();
   </script>
 </body>
