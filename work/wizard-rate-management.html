@@ -407,29 +407,7 @@
     <section class="max-w-[1680px] mx-auto px-6 sm:px-16 py-12 md:py-20" id="s03">
       <h2 class="reveal t-h2 mb-4 md:mb-6"><span class="text-latte-dark mr-3 md:mr-4" aria-hidden="true">03</span><span data-i18n="s03.heading">Cinco decisiones que dieron forma al flujo</span></h2>
       <!-- TODO: añadir qué aportaron Customer Success y QA (aparecen en el equipo, pero no hay información sobre su papel). -->
-
-      <!-- TODO: confirmar si "IA" en la referencia de Autofill Units significa inteligencia artificial o arquitectura de la información. -->
-      <div id="sketches-carousel" class="reveal group relative aspect-[16/9] rounded-2xl overflow-hidden bg-[#FAFAFA] border border-ink/[0.06]">
-        <div id="sketches-carousel-track" class="flex h-full transition-transform duration-500 ease-out">
-          <img src="wizard-rate-management-sketches-1.png" data-i18n="s02.carousel.alt1" data-i18n-attr="alt" alt="Flujo de rellenado automático de un proyecto anterior (Autofill Units)" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
-          <img src="wizard-rate-management-sketches-2.png" data-i18n="s02.carousel.alt2" data-i18n-attr="alt" alt="Referencias de estados de subida correcta, borrado masivo y selección masiva" class="w-full h-full object-contain p-3 sm:p-6 md:p-10 shrink-0">
-        </div>
-
-        <button type="button" id="sketches-carousel-prev" data-i18n="carousel.prevAria" data-i18n-attr="aria-label" aria-label="Imagen anterior" class="focus-ring absolute top-1/2 left-4 -translate-y-1/2 w-9 h-9 hidden sm:flex items-center justify-center rounded-full bg-paper/90 backdrop-blur-sm text-ink hover:bg-paper transition-opacity opacity-0 group-hover:opacity-100 focus-visible:opacity-100 shadow-sm">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-        </button>
-        <button type="button" id="sketches-carousel-next" data-i18n="carousel.nextAria" data-i18n-attr="aria-label" aria-label="Imagen siguiente" class="focus-ring absolute top-1/2 right-4 -translate-y-1/2 w-9 h-9 hidden sm:flex items-center justify-center rounded-full bg-paper/90 backdrop-blur-sm text-ink hover:bg-paper transition-opacity opacity-0 group-hover:opacity-100 focus-visible:opacity-100 shadow-sm">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-        </button>
-
-        <div class="absolute bottom-4 inset-x-0 hidden sm:flex items-center justify-center gap-2">
-          <button type="button" class="sketches-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink transition-colors" data-index="0" aria-label="Ir a la imagen 1"></button>
-          <button type="button" class="sketches-carousel-dot focus-ring w-2 h-2 rounded-full bg-ink/25 transition-colors" data-index="1" aria-label="Ir a la imagen 2"></button>
-        </div>
-      </div>
-      <p class="reveal t-s text-slate mt-3" data-i18n="s02.carousel.cap">Patrones de proyectos anteriores que usé como punto de partida: un flujo de rellenado automático y los estados de subida correcta, borrado masivo y selección masiva.</p>
-
-      <article class="mt-16 md:mt-24">
+      <article>
         <div class="reveal">
           <div class="flex items-center gap-3 mb-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">1</span><h3 class="t-h4 t-medium" data-i18n="s03.d1.title">Un flujo por etapas, no un formulario</h3></div>
           <p class="t-p text-slate" data-i18n="s03.d1.body">Dividí la subida en pasos claros: subir el archivo, procesarlo, revisarlo, añadirlo y, si hace falta, editarlo después. Así la revisión ocurre antes de que las tarifas entren en el sistema, y el usuario siempre sabe en qué punto está su archivo.</p>
@@ -758,9 +736,6 @@
         's02.validate.1': "Si el flujo funcionaba con freight forwarders reales.",
         's02.validate.2': "Cuántos errores detectaba la IA y cuántos falsos positivos daba.",
         's02.validate.3': "Qué tiempo de espera era aceptable.",
-        's02.carousel.alt1': "Flujo de rellenado automático de un proyecto anterior (Autofill Units)",
-        's02.carousel.alt2': "Referencias de estados de subida correcta, borrado masivo y selección masiva",
-        's02.carousel.cap': "Patrones de proyectos anteriores que usé como punto de partida: un flujo de rellenado automático y los estados de subida correcta, borrado masivo y selección masiva.",
         's03.map.alt': "Mapa completo del flujo: selección y procesamiento del archivo, revisión de datos, añadido a la base de datos y página de edición, con los escenarios anotados",
         's03.map.cap': "Mapa del flujo con los escenarios que fui acordando con el equipo técnico, incluidos los casos de error.",
         's03.map.open': "Ver a tamaño completo ↗",
@@ -936,9 +911,6 @@
         's02.validate.1': "Whether the flow worked with real freight forwarders.",
         's02.validate.2': "How many errors the AI caught, and how many false positives it gave.",
         's02.validate.3': "What waiting time was acceptable.",
-        's02.carousel.alt1': "Automatic fill flow from a previous project (Autofill Units)",
-        's02.carousel.alt2': "References for upload success, bulk delete and bulk selection states",
-        's02.carousel.cap': "Patterns from previous projects I used as a starting point: an automatic fill flow and the states for upload success, bulk delete and bulk selection.",
         's03.map.alt': "Full flow map: file selection and processing, data review, adding to the database and the edit page, with annotated scenarios",
         's03.map.cap': "Flow map with the scenarios I agreed with engineering along the way, including error cases.",
         's03.map.open': "View full size ↗",
@@ -1265,15 +1237,6 @@
       inactiveDotClass: 'bg-ink/25',
     });
 
-    initCarousel({
-      containerId: 'sketches-carousel',
-      trackId: 'sketches-carousel-track',
-      prevId: 'sketches-carousel-prev',
-      nextId: 'sketches-carousel-next',
-      dotClass: 'sketches-carousel-dot',
-      activeDotClass: 'bg-ink',
-      inactiveDotClass: 'bg-ink/25',
-    });
 
     initCarousel({
       containerId: 'upload-carousel',
