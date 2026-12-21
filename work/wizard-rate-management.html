@@ -176,6 +176,18 @@
   }
   .ff-tip-h { display: none; }
   @media (min-width: 768px) { .ff-tip-h { display: block; } }
+  /* ===== Animación del flujo del wizard ===== */
+  .wzf-scene { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s ease; }
+  .wzf-scene.is-on { opacity: 1; }
+  .wzf-wash { position: absolute; inset: 0; background: rgb(255 255 255 / .55); opacity: 0; transition: opacity .4s ease; pointer-events: none; }
+  .wzf-drop { position: absolute; left: 37.56%; top: 38.72%; width: 24.93%; height: auto; opacity: 0; transform: translate(-6%, 10%) scale(.96); transition: opacity .45s ease, transform .6s cubic-bezier(.22, 1, .36, 1); pointer-events: none; filter: drop-shadow(0 8px 24px rgb(0 0 0 / .12)); }
+  #wz-flow.is-dropping .wzf-wash, #wz-flow.is-dropping .wzf-drop { opacity: 1; }
+  #wz-flow.is-dropping .wzf-drop { transform: none; }
+  .wzf-bar { display: block; height: 2px; border-radius: 2px; background: rgb(var(--c-ink) / .12); overflow: hidden; }
+  .wzf-fill { display: block; height: 100%; width: 0; background: rgb(var(--c-ink)); }
+  .wzf-step { color: rgb(var(--c-slate)); transition: color .3s ease; }
+  .wzf-step.is-active { color: rgb(var(--c-ink)); }
+  @media (prefers-reduced-motion: reduce) { .wzf-scene, .wzf-wash, .wzf-drop { transition: none; } }
 </style>
 </head>
 
@@ -420,6 +432,37 @@
       </div>
 
       <div class="reveal mb-10 md:mb-16">
+        <div id="wz-flow" class="relative aspect-[2400/1511] rounded-2xl overflow-hidden border border-ink/15 bg-[#F6F6F6]" role="img" data-i18n="s04.flow.aria" data-i18n-attr="aria-label" aria-label="Animación del flujo del wizard: subir y seleccionar el archivo, revisar los datos, añadirlo a la base de datos y editarlo después">
+          <img src="wizard-rate-management-flow-1.webp" alt="" aria-hidden="true" class="wzf-scene is-on" decoding="async">
+          <img src="wizard-rate-management-flow-2.webp" alt="" aria-hidden="true" class="wzf-scene" loading="lazy" decoding="async">
+          <img src="wizard-rate-management-flow-3.webp" alt="" aria-hidden="true" class="wzf-scene" loading="lazy" decoding="async">
+          <img src="wizard-rate-management-flow-4.webp" alt="" aria-hidden="true" class="wzf-scene" loading="lazy" decoding="async">
+          <img src="wizard-rate-management-flow-5.webp" alt="" aria-hidden="true" class="wzf-scene" loading="lazy" decoding="async">
+          <img src="wizard-rate-management-flow-6.webp" alt="" aria-hidden="true" class="wzf-scene" loading="lazy" decoding="async">
+          <span class="wzf-wash" aria-hidden="true"></span>
+          <img src="wizard-rate-management-flow-drop.png" alt="" aria-hidden="true" class="wzf-drop" decoding="async">
+        </div>
+        <div id="wz-flow-steps" class="mt-5 grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-4">
+          <button type="button" class="wzf-step focus-ring rounded text-left" data-step="0">
+            <span class="wzf-bar mb-3"><span class="wzf-fill"></span></span>
+            <span class="block t-s"><span class="t-medium">1</span> <span data-i18n="s04.flow.step1">Seleccionar archivo y procesamiento</span></span>
+          </button>
+          <button type="button" class="wzf-step focus-ring rounded text-left" data-step="1">
+            <span class="wzf-bar mb-3"><span class="wzf-fill"></span></span>
+            <span class="block t-s"><span class="t-medium">2</span> <span data-i18n="s04.flow.step2">Revisar datos</span></span>
+          </button>
+          <button type="button" class="wzf-step focus-ring rounded text-left" data-step="2">
+            <span class="wzf-bar mb-3"><span class="wzf-fill"></span></span>
+            <span class="block t-s"><span class="t-medium">3</span> <span data-i18n="s04.flow.step3">Añadir a la base de datos</span></span>
+          </button>
+          <button type="button" class="wzf-step focus-ring rounded text-left" data-step="3">
+            <span class="wzf-bar mb-3"><span class="wzf-fill"></span></span>
+            <span class="block t-s"><span class="t-medium">4</span> <span data-i18n="s04.flow.step4">Editar tras la subida</span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reveal mb-10 md:mb-16">
         <p class="t-h6 text-slate mb-8" data-i18n="s03.label2">Carga de archivos</p>
 
         <div class="flex flex-col gap-8 xl:flex-row md:items-stretch md:gap-0">
@@ -623,6 +666,11 @@
         's04.heading': 'Un wizard guiado = mil dolores de cabeza menos',
         's04.label1': 'Enfoque',
         's04.p1': 'En vez de seguir dependiendo de archivos de Excel sueltos, diseñamos un wizard paso a paso que guía al usuario desde la carga del archivo hasta la validación y confirmación de los cambios, detectando errores automáticamente antes de que lleguen a producción. A pesar de no haber podido testear la propuesta con usuarios reales, el resultado fue bastante óptimo: nuestros freight forwarders quedaron conformes con la nueva funcionalidad y destacaron que la interfaz se veía mucho más limpia, y que el proceso podía ser más íntimo entre el usuario y la plataforma, en vez de tener que pasar por una revisión del soporte interno de la empresa.',
+        's04.flow.aria': 'Animación del flujo del wizard: subir y seleccionar el archivo, revisar los datos, añadirlo a la base de datos y editarlo después',
+        's04.flow.step1': 'Seleccionar archivo y procesamiento',
+        's04.flow.step2': 'Revisar datos',
+        's04.flow.step3': 'Añadir a la base de datos',
+        's04.flow.step4': 'Editar tras la subida',
         's04.label2': 'Funcionalidades<br class="hidden md:block"> entregadas',
         's04.feature1.title': 'Rediseño completo a nivel de precio, usuario e interfaz',
         's04.feature1.body': 'No tenía nada que ver con la versión anterior: se reformula toda la interfaz y las diferentes funcionalidades del sistema para garantizar que el proceso de subida de archivos sea el elemento central a nivel visual.',
@@ -724,6 +772,11 @@
         's04.heading': 'A guided wizard = a thousand fewer headaches',
         's04.label1': 'Approach',
         's04.p1': 'Instead of continuing to rely on loose Excel files, we designed a step-by-step wizard that guides the user from file upload through validation and confirmation of changes, automatically catching errors before they reach production. Even though we weren’t able to test the proposal with real users, the outcome was quite positive: our freight forwarders were happy with the new feature and noted that the interface looked much cleaner, and that the process felt more direct between the user and the platform, instead of having to go through a review by the company’s internal support team.',
+        's04.flow.aria': 'Animation of the wizard flow: uploading and selecting the file, checking the data, adding it to the database and editing it afterwards',
+        's04.flow.step1': 'Select file &amp; processing',
+        's04.flow.step2': 'Check data',
+        's04.flow.step3': 'Add to database',
+        's04.flow.step4': 'Edit after uploading',
         's04.label2': 'Features<br class="hidden md:block"> delivered',
         's04.feature1.title': 'Complete redesign at the pricing, user, and interface level',
         's04.feature1.body': 'It had nothing to do with the previous version: the entire interface and the system’s different features were reformulated to ensure the file upload process was the central visual element.',
@@ -1147,6 +1200,72 @@
         let saved = null; try { saved = localStorage.getItem('theme'); } catch (err) {}
         if (saved !== 'light' && saved !== 'dark') document.documentElement.setAttribute('data-theme', e.matches ? 'dark' : 'light');
       });
+    })();
+  </script>
+<script>
+    // ===== Animación en bucle del flujo del wizard =====
+    (function () {
+      const root = document.getElementById('wz-flow');
+      const stepsWrap = document.getElementById('wz-flow-steps');
+      if (!root || !stepsWrap) return;
+      const scenes = root.querySelectorAll('.wzf-scene');
+      const steps = stepsWrap.querySelectorAll('.wzf-step');
+      const fills = stepsWrap.querySelectorAll('.wzf-fill');
+      // Escena → paso (0: elegir archivo, 1: proveedor, 2: procesando, 3: check data, 4: completado, 5: editar)
+      const timeline = [
+        { scene: 0, step: 0, dur: 2600, drop: 700 },
+        { scene: 1, step: 0, dur: 2400 },
+        { scene: 2, step: 0, dur: 2400 },
+        { scene: 3, step: 1, dur: 3400 },
+        { scene: 4, step: 2, dur: 2800 },
+        { scene: 5, step: 3, dur: 3200 },
+      ];
+      const stepStart = [], stepDur = [0, 0, 0, 0];
+      let acc = 0;
+      timeline.forEach((t) => { if (stepStart[t.step] === undefined) stepStart[t.step] = acc; stepDur[t.step] += t.dur; t.start = acc; acc += t.dur; });
+      const total = acc;
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let elapsed = 0, last = null, visible = false, raf = null, current = -1;
+
+      function render() {
+        const t = timeline.find((x) => elapsed >= x.start && elapsed < x.start + x.dur) || timeline[timeline.length - 1];
+        const idx = timeline.indexOf(t);
+        if (idx !== current) {
+          scenes.forEach((s, i) => s.classList.toggle('is-on', i === t.scene));
+          current = idx;
+        }
+        root.classList.toggle('is-dropping', t.drop !== undefined && elapsed - t.start >= t.drop);
+        steps.forEach((b, i) => {
+          b.classList.toggle('is-active', i === t.step);
+          let p = 0;
+          if (i < t.step) p = 1;
+          else if (i === t.step) p = reduce ? 1 : (elapsed - stepStart[i]) / stepDur[i];
+          fills[i].style.width = (Math.min(1, Math.max(0, p)) * 100) + '%';
+        });
+      }
+      function tick(now) {
+        if (last !== null) elapsed = (elapsed + (now - last)) % total;
+        last = now;
+        render();
+        raf = requestAnimationFrame(tick);
+      }
+      function play() { if (reduce || raf) return; last = null; raf = requestAnimationFrame(tick); }
+      function pause() { if (raf) cancelAnimationFrame(raf); raf = null; }
+
+      steps.forEach((b, i) => b.addEventListener('click', () => {
+        elapsed = i === 0 && reduce ? timeline[0].drop : stepStart[i];
+        render();
+      }));
+
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver((entries) => {
+          visible = entries[0].isIntersecting;
+          visible && !document.hidden ? play() : pause();
+        }, { threshold: 0.25 }).observe(root);
+        document.addEventListener('visibilitychange', () => { document.hidden ? pause() : (visible && play()); });
+      } else { play(); }
+      if (reduce) { elapsed = timeline[0].drop; render(); }
+      else render();
     })();
   </script>
 </body>
