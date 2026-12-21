@@ -543,28 +543,24 @@
       </div>
 
       <div class="reveal mt-12 md:mt-20">
-        <h3 class="t-h4 t-medium mb-6" data-i18n="s04.map.title">Del problema a la solución</h3>
+        <h3 class="t-h4 t-medium mb-6" data-i18n="s04.map.title">Este proyecto solucionó</h3>
         <!-- TODO: confirmar si existe un historial de cambios por tarifa (quién cambió qué valor y cuándo). Si existe, añadirlo a «Sin visibilidad». -->
-        <div class="grid sm:grid-cols-2 gap-4 md:gap-6">
+        <div class="grid gap-4 md:gap-6">
           <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
             <h4 class="t-h4 t-medium mb-3" data-i18n="s04.ba1.h">Errores silenciosos</h4>
-            <p class="t-p text-slate"><strong class="font-medium text-ink"><span data-i18n="s04.ba.before">Antes:</span></strong> <span data-i18n="s04.ba1.before">Un error en una celda podía afectar a muchas tarifas y no se veía hasta que ya estaban en el sistema.</span></p>
-            <p class="t-p text-slate mt-3"><strong class="font-medium text-ink"><span data-i18n="s04.ba.after">Después:</span></strong> <span data-i18n="s04.ba1.after">Los errores se señalan fila a fila antes de subir, y un filtro muestra solo los que fallan.</span></p>
+            <p class="t-p text-slate" data-i18n="s04.ba1.sum">Los errores ya no llegan al sistema sin que nadie los vea: se señalan fila a fila antes de subir el archivo.</p>
           </div>
           <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
             <h4 class="t-h4 t-medium mb-3" data-i18n="s04.ba2.h">Sin visibilidad</h4>
-            <p class="t-p text-slate"><strong class="font-medium text-ink"><span data-i18n="s04.ba.before">Antes:</span></strong> <span data-i18n="s04.ba2.before">No había dónde buscar los archivos subidos ni saber quién los subió, cuándo o en qué estado estaban.</span></p>
-            <p class="t-p text-slate mt-3"><strong class="font-medium text-ink"><span data-i18n="s04.ba.after">Después:</span></strong> <span data-i18n="s04.ba2.after">Una página de archivos con transportista, fechas de validez, quién y cuándo lo subió y su estado, con búsqueda y filtros.</span></p>
+            <p class="t-p text-slate" data-i18n="s04.ba2.sum">Antes no había dónde ver los archivos subidos; ahora una página muestra quién subió cada uno, cuándo y en qué estado está.</p>
           </div>
           <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
             <h4 class="t-h4 t-medium mb-3" data-i18n="s04.ba3.h">Trabajo manual</h4>
-            <p class="t-p text-slate"><strong class="font-medium text-ink"><span data-i18n="s04.ba.before">Antes:</span></strong> <span data-i18n="s04.ba3.before">Cargar y validar un archivo podía llevar horas de trabajo repetitivo.</span></p>
-            <p class="t-p text-slate mt-3"><strong class="font-medium text-ink"><span data-i18n="s04.ba.after">Después:</span></strong> <span data-i18n="s04.ba3.after">El análisis automático, la plantilla y herramientas en bloque como buscar y reemplazar reducen ese trabajo.</span></p>
+            <p class="t-p text-slate" data-i18n="s04.ba3.sum">Lo que antes eran horas de trabajo repetitivo ahora lo reducen el análisis automático, la plantilla y las herramientas en bloque.</p>
           </div>
           <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
             <h4 class="t-h4 t-medium mb-3" data-i18n="s04.ba4.h">Dependencia del soporte</h4>
-            <p class="t-p text-slate"><strong class="font-medium text-ink"><span data-i18n="s04.ba.before">Antes:</span></strong> <span data-i18n="s04.ba4.before">Los archivos con problemas acababan en una revisión manual del equipo de soporte.</span></p>
-            <p class="t-p text-slate mt-3"><strong class="font-medium text-ink"><span data-i18n="s04.ba.after">Después:</span></strong> <span data-i18n="s04.ba4.after">El usuario corrige por su cuenta; la revisión manual queda como salida, no como paso obligatorio.</span></p>
+            <p class="t-p text-slate" data-i18n="s04.ba4.sum">Los archivos con problemas ya no dependen del soporte: el usuario los corrige por su cuenta y la revisión manual queda como opción.</p>
           </div>
         </div>
       </div>
@@ -574,31 +570,8 @@
     <section class="max-w-[1680px] mx-auto px-6 sm:px-16 py-12 md:py-20" id="s05">
       <h2 class="reveal t-h2 mb-4 md:mb-6"><span class="text-latte-dark mr-3 md:mr-4" aria-hidden="true">05</span><span data-i18n="s05.heading">Qué cambió, y qué no puedo afirmar</span></h2>
 
-      <div class="reveal">
-        <p class="t-p text-slate" data-i18n="s05.p1">Separo lo que se midió, lo que nos contaron los usuarios y lo que esperábamos conseguir. No son lo mismo, y prefiero no mezclarlos.</p>
-      </div>
 
-      <div class="reveal grid sm:grid-cols-3 gap-x-8 gap-y-10 md:gap-x-10 mt-12 md:mt-16">
-        <div>
-          <!-- TODO: definir el 90%: ¿90% de qué errores, frente a qué base, en qué periodo y cómo se midió? -->
-          <p class="t-h2 mb-2 tabular-nums" data-countup data-i18n="s05.stat1.number">90%*</p>
-          <p class="t-h5 text-ink mb-1" data-i18n="s05.stat1.label">Errores detectados antes de producción</p>
-          <p class="t-p text-slate" data-i18n="s05.stat1.body">Estimación del equipo de Product Management tras el lanzamiento.</p>
-        </div>
-        <div class="sm:border-l sm:border-ink/[0.08] sm:pl-8">
-          <p class="t-h2 mb-2 tabular-nums" data-countup data-i18n="s05.stat2.number">+5K</p>
-          <p class="t-h5 text-ink mb-1" data-i18n="s05.stat2.label">Filas por archivo</p>
-          <p class="t-p text-slate" data-i18n="s05.stat2.body">Contexto, no resultado: el volumen que el flujo tenía que manejar.</p>
-        </div>
-        <div class="sm:border-l sm:border-ink/[0.08] sm:pl-8">
-          <p class="t-h2 mb-2 tabular-nums" data-countup data-i18n="s05.stat3.number">50+</p>
-          <p class="t-h5 text-ink mb-1" data-i18n="s05.stat3.label">Transportistas</p>
-          <p class="t-p text-slate" data-i18n="s05.stat3.body">Con los que trabajaba la empresa en aquel momento.</p>
-        </div>
-      </div>
-      <p class="reveal t-s text-slate mt-6" data-i18n="s05.footnote">*Cifra aproximada, medida por el equipo de Product Management.</p>
-
-      <div class="reveal grid gap-6 md:gap-8 mt-12 md:mt-16">
+      <div class="reveal grid gap-6 md:gap-8 mt-6 md:mt-8">
         <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
           <h3 class="t-h4 t-medium mb-3" data-i18n="s05.qual.title">Lo que nos contaron</h3>
           <div class="space-y-4">
@@ -788,34 +761,17 @@
         's04.step.5.title': "Confirmación",
         's04.step.5.body': "Cuando el usuario confirma, los datos se añaden al sistema y un aviso lo confirma. Después se pueden seguir editando desde la página de archivos.",
         's04.carousel.cap': "De izquierda a derecha: subida con instrucciones y plantilla, arrastrar y soltar sobre el Tariff Manager, revisión de datos, procesamiento en segundo plano y confirmación.",
-        's04.ba.before': "Antes:",
-        's04.ba.after': "Después:",
         's04.ba1.h': "Errores silenciosos",
-        's04.ba1.before': "Un error en una celda podía afectar a muchas tarifas y no se veía hasta que ya estaban en el sistema.",
-        's04.ba1.after': "Los errores se señalan fila a fila antes de subir, y un filtro muestra solo los que fallan.",
         's04.ba2.h': "Sin visibilidad",
-        's04.ba2.before': "No había dónde buscar los archivos subidos ni saber quién los subió, cuándo o en qué estado estaban.",
-        's04.ba2.after': "Una página de archivos con transportista, fechas de validez, quién y cuándo lo subió y su estado, con búsqueda y filtros.",
         's04.ba3.h': "Trabajo manual",
-        's04.ba3.before': "Cargar y validar un archivo podía llevar horas de trabajo repetitivo.",
-        's04.ba3.after': "El análisis automático, la plantilla y herramientas en bloque como buscar y reemplazar reducen ese trabajo.",
         's04.ba4.h': "Dependencia del soporte",
-        's04.ba4.before': "Los archivos con problemas acababan en una revisión manual del equipo de soporte.",
-        's04.ba4.after': "El usuario corrige por su cuenta; la revisión manual queda como salida, no como paso obligatorio.",
-        's04.map.title': "Del problema a la solución",
+        's04.map.title': "Este proyecto solucionó",
+        's04.ba1.sum': "Los errores ya no llegan al sistema sin que nadie los vea: se señalan fila a fila antes de subir el archivo.",
+        's04.ba2.sum': "Antes no había dónde ver los archivos subidos; ahora una página muestra quién subió cada uno, cuándo y en qué estado está.",
+        's04.ba3.sum': "Lo que antes eran horas de trabajo repetitivo ahora lo reducen el análisis automático, la plantilla y las herramientas en bloque.",
+        's04.ba4.sum': "Los archivos con problemas ya no dependen del soporte: el usuario los corrige por su cuenta y la revisión manual queda como opción.",
         's05.eyebrow': "Impacto",
         's05.heading': "Qué cambió, y qué no puedo afirmar",
-        's05.p1': "Separo lo que se midió, lo que nos contaron los usuarios y lo que esperábamos conseguir. No son lo mismo, y prefiero no mezclarlos.",
-        's05.stat1.number': "90%*",
-        's05.stat1.label': "Errores detectados antes de producción",
-        's05.stat1.body': "Estimación del equipo de Product Management tras el lanzamiento.",
-        's05.stat2.number': "+5K",
-        's05.stat2.label': "Filas por archivo",
-        's05.stat2.body': "Contexto, no resultado: el volumen que el flujo tenía que manejar.",
-        's05.stat3.number': "50+",
-        's05.stat3.label': "Transportistas",
-        's05.stat3.body': "Con los que trabajaba la empresa en aquel momento.",
-        's05.footnote': "*Cifra aproximada, medida por el equipo de Product Management.",
         's05.qual.title': "Lo que nos contaron",
         's05.qual.p1': "Los freight forwarders quedaron conformes con la nueva funcionalidad. Destacaron que la interfaz era mucho más limpia y que el proceso era más directo, sin tener que pasar por la revisión del soporte interno.",
         's05.qual.p2': "Los equipos internos se quitaron parte de ese trabajo y pudieron dedicarse a mejorar otras funcionalidades.",
@@ -967,34 +923,17 @@
         's04.step.5.title': "Confirmation",
         's04.step.5.body': "When the user confirms, the data is added to the system and a message confirms it. It can still be edited later from the files page.",
         's04.carousel.cap': "In order: upload with instructions and template, drag and drop onto the Tariff Manager, data review, background processing and confirmation.",
-        's04.ba.before': "Before:",
-        's04.ba.after': "After:",
         's04.ba1.h': "Silent errors",
-        's04.ba1.before': "A mistake in one cell could affect many rates and went unnoticed until they were already in the system.",
-        's04.ba1.after': "Errors are flagged row by row before uploading, and a filter shows only the failing ones.",
         's04.ba2.h': "No visibility",
-        's04.ba2.before': "There was nowhere to find uploaded files or see who uploaded them, when, or what state they were in.",
-        's04.ba2.after': "A files page with carrier, validity dates, who uploaded each file and when, and its status, with search and filters.",
         's04.ba3.h': "Manual work",
-        's04.ba3.before': "Loading and validating a file could take hours of repetitive work.",
-        's04.ba3.after': "Automated analysis, the template and bulk tools such as find and replace cut down that work.",
         's04.ba4.h': "Reliance on support",
-        's04.ba4.before': "Files with problems ended up in a manual review by the support team.",
-        's04.ba4.after': "Users fix things themselves; manual review becomes a way out, not a required step.",
-        's04.map.title': "From problem to solution",
+        's04.map.title': "What this project solved",
+        's04.ba1.sum': "Errors no longer reach the system unnoticed: they are flagged row by row before the file is uploaded.",
+        's04.ba2.sum': "There was nowhere to see uploaded files; now one page shows who uploaded each one, when, and what state it is in.",
+        's04.ba3.sum': "What used to be hours of repetitive work is now cut down by automated analysis, the template and bulk tools.",
+        's04.ba4.sum': "Files with problems no longer depend on support: users fix them themselves, and manual review is just an option.",
         's05.eyebrow': "Impact",
         's05.heading': "What changed, and what I can’t claim",
-        's05.p1': "I separate what was measured, what users told us and what we expected to achieve. They are not the same, and I’d rather not mix them.",
-        's05.stat1.number': "90%*",
-        's05.stat1.label': "Errors caught before production",
-        's05.stat1.body': "Estimate by the Product Management team after launch.",
-        's05.stat2.number': "5K+",
-        's05.stat2.label': "Rows per file",
-        's05.stat2.body': "Context, not a result: the volume the flow had to handle.",
-        's05.stat3.number': "50+",
-        's05.stat3.label': "Carriers",
-        's05.stat3.body': "That the company worked with at the time.",
-        's05.footnote': "*Approximate figure, measured by the Product Management team.",
         's05.qual.title': "What we heard",
         's05.qual.p1': "Freight forwarders were happy with the new feature. They pointed out that the interface was much cleaner and that the process was more direct, without having to go through an internal support review.",
         's05.qual.p2': "Internal teams were relieved of part of that work and could focus on improving other features.",
