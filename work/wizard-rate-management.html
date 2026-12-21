@@ -500,49 +500,7 @@
           <p class="t-p text-slate" data-i18n="s03.d5.challenge">Aplicar cambios automáticos sin revisión sobre precios era arriesgado.</p>
           <div class="grid md:grid-cols-2 gap-4 md:gap-6 mt-6"><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.did.h">Qué hice</h4><p class="t-p text-slate" data-i18n="s03.d5.decision">La IA señala los errores, pero es el usuario quien revisa, corrige y confirma la subida.</p></div><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.why.h">Por qué</h4><p class="t-p text-slate" data-i18n="s03.d5.why">En precios, cada error tiene un coste real, así que la última palabra la tiene quien conoce las tarifas. Se automatiza la búsqueda de errores sin quitarle el control.</p></div></div>
         </div>
-        
-        <div class="reveal mt-10 md:mt-14">
-          <h4 class="t-h4 t-medium mb-6" data-i18n="s03.pipe.label">Quién hace qué</h4>
-          <div role="table" class="border-b border-ink/10">
-            <div role="row" class="hidden sm:grid sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 pb-3">
-              <p role="columnheader" class="t-s text-slate" data-i18n="s03.pipe.col1">Acción</p>
-              <p role="columnheader" class="t-s text-slate" data-i18n="s03.pipe.col2">Descripción</p>
-              <p role="columnheader" class="t-s text-slate" data-i18n="s03.pipe.col3">Quién</p>
-            </div>
-            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
-              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">1</span><span class="t-h4 t-medium" data-i18n="s03.pipe.1.title">Archivo de entrada</span></div>
-              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.1.body">El usuario sube el Excel y elige el transportista.</p>
-              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
-            </div>
-            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
-              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">2</span><span class="t-h4 t-medium" data-i18n="s03.pipe.2.title">Análisis automático</span></div>
-              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.2.body">El sistema interpreta las pestañas, columnas y valores del archivo.</p>
-              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full border border-ink/25 text-ink px-2.5 py-0.5 t-s" data-i18n="s03.pipe.system">Sistema</span></div>
-            </div>
-            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
-              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">3</span><span class="t-h4 t-medium" data-i18n="s03.pipe.3.title">Incidencia detectada</span></div>
-              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.3.body">Marca la fila y la celda donde hay un posible error.</p>
-              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full border border-ink/25 text-ink px-2.5 py-0.5 t-s" data-i18n="s03.pipe.system">Sistema</span></div>
-            </div>
-            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
-              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">4</span><span class="t-h4 t-medium" data-i18n="s03.pipe.4.title">Revisión</span></div>
-              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.4.body">El usuario filtra por errores y revisa cada caso.</p>
-              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
-            </div>
-            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
-              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">5</span><span class="t-h4 t-medium" data-i18n="s03.pipe.5.title">Corrección</span></div>
-              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.5.body">Corrige en la propia tabla, en bloque o pide una revisión manual.</p>
-              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
-            </div>
-            <div role="row" class="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_8rem] gap-x-6 md:gap-x-10 gap-y-1 py-5 border-t border-ink/10">
-              <div role="cell" class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">6</span><span class="t-h4 t-medium" data-i18n="s03.pipe.6.title">Datos validados</span></div>
-              <p role="cell" class="t-p text-slate col-span-2 sm:col-span-1 row-start-2 sm:row-start-auto" data-i18n="s03.pipe.6.body">El usuario confirma, y solo entonces los datos se añaden al sistema.</p>
-              <div role="cell" class="row-start-1 col-start-2 sm:row-start-auto sm:col-start-auto"><span class="inline-block rounded-full bg-ink text-paper px-2.5 py-0.5 t-s" data-i18n="s03.pipe.user">Usuario</span></div>
-            </div>
-          </div>
-          <!-- TODO: concretar qué tipos de error detecta el análisis (formatos, valores vacíos, transportista desconocido, columnas no reconocidas…) y cómo se decide qué es un error. -->
-          <p class="t-s text-slate mt-4" data-i18n="s03.pipe.note">Mi trabajo no fue el modelo de análisis, sino cómo se presentan sus resultados y qué puede hacer el usuario con ellos.</p>
-        </div>
+        <!-- TODO: concretar qué tipos de error detecta el análisis (formatos, valores vacíos, transportista desconocido, columnas no reconocidas…) y cómo se decide qué es un error. -->
       </article>
 
       <div class="reveal mt-12 md:mt-20 rounded-2xl border border-ink/15 bg-paper p-6 md:p-10">
@@ -861,25 +819,6 @@
         's03.d4.decision': "Marqué los errores en la celda para corregirlos allí mismo, con un filtro «Mostrar solo errores» y la opción de pedir una revisión manual.",
         's03.d4.why': "Exigir perfección devolvía el trabajo al soporte. Así el usuario resuelve la mayoría de casos solo y tiene una salida para el resto.",
         's03.d4.title': "Errores que se ven, pero no bloquean",
-        's03.pipe.col1': "Acción",
-        's03.pipe.col2': "Descripción",
-        's03.pipe.col3': "Quién",
-        's03.pipe.user': "Usuario",
-        's03.pipe.system': "Sistema",
-        's03.pipe.1.title': "Archivo de entrada",
-        's03.pipe.1.body': "El usuario sube el Excel y elige el transportista.",
-        's03.pipe.2.title': "Análisis automático",
-        's03.pipe.2.body': "El sistema interpreta las pestañas, columnas y valores del archivo.",
-        's03.pipe.3.title': "Incidencia detectada",
-        's03.pipe.3.body': "Marca la fila y la celda donde hay un posible error.",
-        's03.pipe.4.title': "Revisión",
-        's03.pipe.4.body': "El usuario filtra por errores y revisa cada caso.",
-        's03.pipe.5.title': "Corrección",
-        's03.pipe.5.body': "Corrige en la propia tabla, en bloque o pide una revisión manual.",
-        's03.pipe.6.title': "Datos validados",
-        's03.pipe.6.body': "El usuario confirma, y solo entonces los datos se añaden al sistema.",
-        's03.pipe.label': "Quién hace qué",
-        's03.pipe.note': "Mi trabajo no fue el modelo de análisis, sino cómo se presentan sus resultados y qué puede hacer el usuario con ellos.",
         's03.d5.challenge': "Aplicar cambios automáticos sin revisión sobre precios era arriesgado.",
         's03.d5.decision': "La IA señala los errores, pero es el usuario quien revisa, corrige y confirma la subida.",
         's03.d5.why': "En precios, cada error tiene un coste real, así que la última palabra la tiene quien conoce las tarifas. Se automatiza la búsqueda de errores sin quitarle el control.",
@@ -1082,25 +1021,6 @@
         's03.d4.decision': "I marked errors on the cell so they could be fixed right there, with a “Show only errors” filter and the option to request a manual review.",
         's03.d4.why': "Demanding perfection pushed the work back to support. This way users solve most cases on their own and have a way out for the rest.",
         's03.d4.title': "Errors that are visible, but don’t block",
-        's03.pipe.col1': "Action",
-        's03.pipe.col2': "Description",
-        's03.pipe.col3': "Who",
-        's03.pipe.user': "User",
-        's03.pipe.system': "System",
-        's03.pipe.1.title': "Input file",
-        's03.pipe.1.body': "The user uploads the Excel file and picks the carrier.",
-        's03.pipe.2.title': "Automated analysis",
-        's03.pipe.2.body': "The system reads the file’s tabs, columns and values.",
-        's03.pipe.3.title': "Detected issue",
-        's03.pipe.3.body': "It marks the row and cell where there may be an error.",
-        's03.pipe.4.title': "User review",
-        's03.pipe.4.body': "The user filters by errors and reviews each case.",
-        's03.pipe.5.title': "Correction",
-        's03.pipe.5.body': "They fix it in the table, in bulk, or request a manual review.",
-        's03.pipe.6.title': "Validated data",
-        's03.pipe.6.body': "The user confirms, and only then is the data added to the system.",
-        's03.pipe.label': "Who does what",
-        's03.pipe.note': "My work wasn’t the analysis model itself, but how its results are presented and what users can do with them.",
         's03.d5.challenge': "Applying automatic changes to prices without review was risky.",
         's03.d5.decision': "The AI flags errors, but it’s the user who reviews, fixes and confirms the upload.",
         's03.d5.why': "With prices, every error has a real cost, so the last word belongs to whoever knows the rates. Finding errors is automated without taking control away from them.",
