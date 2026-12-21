@@ -432,8 +432,7 @@
       <article class="mt-16 md:mt-24">
         <div class="reveal">
           <div class="flex items-center gap-3 mb-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">1</span><h3 class="t-h4 t-medium" data-i18n="s03.d1.title">Un flujo por etapas, no un formulario</h3></div>
-          <p class="t-p text-slate" data-i18n="s03.d1.challenge">Un solo formulario mezclaba datos, subida y envío, y la revisión llegaba cuando las tarifas ya estaban en el sistema.</p>
-          <div class="grid md:grid-cols-2 gap-4 md:gap-6 mt-6"><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.did.h">Qué hice</h4><p class="t-p text-slate" data-i18n="s03.d1.decision">Dividí el proceso en etapas: subir, procesar, revisar, añadir y editar.</p></div><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.why.h">Por qué</h4><p class="t-p text-slate" data-i18n="s03.d1.why">Así el sistema trabaja sin bloquear al usuario y la revisión ocurre antes, no después. Cada paso tiene un objetivo y el usuario sabe siempre dónde está su archivo.</p></div></div>
+          <p class="t-p text-slate" data-i18n="s03.d1.body">Dividí la subida en pasos claros: subir el archivo, procesarlo, revisarlo, añadirlo y, si hace falta, editarlo después. Así la revisión ocurre antes de que las tarifas entren en el sistema, y el usuario siempre sabe en qué punto está su archivo.</p>
         </div>
         <figure class="reveal mt-10 md:mt-14">
           <div class="rounded-2xl overflow-hidden bg-[#FAFAFA] border border-ink/[0.06] p-2 sm:p-4 md:p-6">
@@ -449,8 +448,7 @@
       <article class="mt-16 md:mt-24">
         <div class="reveal">
           <div class="flex items-center gap-3 mb-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">2</span><h3 class="t-h4 t-medium" data-i18n="s03.d2.title">Procesar en segundo plano</h3></div>
-          <p class="t-p text-slate" data-i18n="s03.d2.challenge">Procesar un archivo grande tardaba, y el procesamiento estaba en beta.</p>
-          <div class="grid md:grid-cols-2 gap-4 md:gap-6 mt-6"><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.did.h">Qué hice</h4><p class="t-p text-slate" data-i18n="s03.d2.decision">Diseñé el procesamiento en segundo plano, con un banner de progreso y el estado de cada archivo en la lista.</p></div><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.why.h">Por qué</h4><p class="t-p text-slate" data-i18n="s03.d2.why">No podía acelerar el sistema, pero sí evitar que la espera bloqueara: el usuario sigue trabajando e incluso puede subir otro archivo.</p></div></div>
+          <p class="t-p text-slate" data-i18n="s03.d2.body">Como procesar un archivo grande tardaba, hice que ocurriera en segundo plano. Un banner muestra el progreso y la lista enseña el estado de cada archivo, así que el usuario puede seguir trabajando o subir otro mientras espera.</p>
         </div>
         <!-- TODO: en Figma, "Notifying processing while user is navigating" está marcado como OUT OF SCOPE, pero existe el toast de éxito (upload-5). Confirmar qué aviso llegó a producción. -->
         <figure class="reveal mt-10 md:mt-14">
@@ -464,8 +462,7 @@
       <article class="mt-16 md:mt-24">
         <div class="reveal">
           <div class="flex items-center gap-3 mb-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">3</span><h3 class="t-h4 t-medium" data-i18n="s03.d3.title">Revisar en una tabla que se parece a su Excel</h3></div>
-          <p class="t-p text-slate" data-i18n="s03.d3.challenge">Revisar miles de filas y varias pestañas en una interfaz web.</p>
-          <div class="grid md:grid-cols-2 gap-4 md:gap-6 mt-6"><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.did.h">Qué hice</h4><p class="t-p text-slate" data-i18n="s03.d3.decision">Diseñé una tabla con la misma estructura que su Excel, con pestañas, filtros y buscar y reemplazar.</p></div><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.why.h">Por qué</h4><p class="t-p text-slate" data-i18n="s03.d3.why">Ya trabajan así cada día, así que hay poco que aprender y los errores aparecen ya señalados. Partir de la tabla de Ant Design también facilitaba el desarrollo.</p></div></div>
+          <p class="t-p text-slate" data-i18n="s03.d3.body">Diseñé la revisión como una tabla con la misma estructura que su Excel: pestañas, columnas, filtros y buscar y reemplazar. Es como ya trabajan a diario, así que apenas hay nada nuevo que aprender, y los errores aparecen ya señalados.</p>
         </div>
         <figure class="reveal mt-10 md:mt-14">
         <div class="rounded-2xl overflow-hidden bg-[#FAFAFA] border border-ink/[0.06] p-3 sm:p-6 md:p-10">
@@ -478,8 +475,7 @@
       <article class="mt-16 md:mt-24">
         <div class="reveal">
           <div class="flex items-center gap-3 mb-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">4</span><h3 class="t-h4 t-medium" data-i18n="s03.d4.title">Errores que se ven, pero no bloquean</h3></div>
-          <p class="t-p text-slate" data-i18n="s03.d4.challenge">Un archivo no podía avanzar hasta estar 100% correcto.</p>
-          <div class="grid md:grid-cols-2 gap-4 md:gap-6 mt-6"><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.did.h">Qué hice</h4><p class="t-p text-slate" data-i18n="s03.d4.decision">Marqué los errores en la celda para corregirlos allí mismo, con un filtro «Mostrar solo errores» y la opción de pedir una revisión manual.</p></div><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.why.h">Por qué</h4><p class="t-p text-slate" data-i18n="s03.d4.why">Exigir perfección devolvía el trabajo al soporte. Así el usuario resuelve la mayoría de casos solo y tiene una salida para el resto.</p></div></div>
+          <p class="t-p text-slate" data-i18n="s03.d4.body">Antes, un archivo no podía avanzar hasta estar perfecto. Ahora los errores se marcan en la celda y se corrigen allí mismo, con un filtro para ver solo los que fallan. Si el usuario no puede resolver algo, puede pedir una revisión manual.</p>
         </div>
         <figure class="reveal mt-10 md:mt-14">
         <div class="rounded-2xl overflow-hidden bg-[#FAFAFA] border border-ink/[0.06] ">
@@ -492,8 +488,7 @@
       <article class="mt-16 md:mt-24">
         <div class="reveal">
           <div class="flex items-center gap-3 mb-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">5</span><h3 class="t-h4 t-medium" data-i18n="s03.d5.title">Automatizar sin quitar el control</h3></div>
-          <p class="t-p text-slate" data-i18n="s03.d5.challenge">Aplicar cambios automáticos sin revisión sobre precios era arriesgado.</p>
-          <div class="grid md:grid-cols-2 gap-4 md:gap-6 mt-6"><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.did.h">Qué hice</h4><p class="t-p text-slate" data-i18n="s03.d5.decision">La IA señala los errores, pero es el usuario quien revisa, corrige y confirma la subida.</p></div><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.why.h">Por qué</h4><p class="t-p text-slate" data-i18n="s03.d5.why">En precios, cada error tiene un coste real, así que la última palabra la tiene quien conoce las tarifas. Se automatiza la búsqueda de errores sin quitarle el control.</p></div></div>
+          <p class="t-p text-slate" data-i18n="s03.d5.body">La IA busca y señala los errores, pero es el usuario quien los revisa, los corrige y confirma la subida. Con precios, cada error tiene un coste real, así que la última palabra la tiene quien conoce las tarifas.</p>
         </div>
         <!-- TODO: concretar qué tipos de error detecta el análisis (formatos, valores vacíos, transportista desconocido, columnas no reconocidas…) y cómo se decide qué es un error. -->
       </article>
@@ -769,34 +764,22 @@
         's03.map.alt': "Mapa completo del flujo: selección y procesamiento del archivo, revisión de datos, añadido a la base de datos y página de edición, con los escenarios anotados",
         's03.map.cap': "Mapa del flujo con los escenarios que fui acordando con el equipo técnico, incluidos los casos de error.",
         's03.map.open': "Ver a tamaño completo ↗",
-        's03.d1.challenge': "Un solo formulario mezclaba datos, subida y envío, y la revisión llegaba cuando las tarifas ya estaban en el sistema.",
-        's03.d1.decision': "Dividí el proceso en etapas: subir, procesar, revisar, añadir y editar.",
-        's03.d1.why': "Así el sistema trabaja sin bloquear al usuario y la revisión ocurre antes, no después. Cada paso tiene un objetivo y el usuario sabe siempre dónde está su archivo.",
-        's03.did.h': "Qué hice",
-        's03.why.h': "Por qué",
         's03.d1.title': "Un flujo por etapas, no un formulario",
+        's03.d1.body': "Dividí la subida en pasos claros: subir el archivo, procesarlo, revisarlo, añadirlo y, si hace falta, editarlo después. Así la revisión ocurre antes de que las tarifas entren en el sistema, y el usuario siempre sabe en qué punto está su archivo.",
         's03.d2.fig.alt': "Página de archivos con el banner de subida al 75% y la lista de archivos con sus estados",
         's03.d2.fig.cap': "El banner muestra el progreso mientras el usuario sigue navegando. La lista refleja el estado de cada archivo: completado, pendiente o necesita atención.",
-        's03.d2.challenge': "Procesar un archivo grande tardaba, y el procesamiento estaba en beta.",
-        's03.d2.decision': "Diseñé el procesamiento en segundo plano, con un banner de progreso y el estado de cada archivo en la lista.",
-        's03.d2.why': "No podía acelerar el sistema, pero sí evitar que la espera bloqueara: el usuario sigue trabajando e incluso puede subir otro archivo.",
         's03.d2.title': "Procesar en segundo plano",
+        's03.d2.body': "Como procesar un archivo grande tardaba, hice que ocurriera en segundo plano. Un banner muestra el progreso y la lista enseña el estado de cada archivo, así que el usuario puede seguir trabajando o subir otro mientras espera.",
         's03.d3.fig.alt': "Pantalla de revisión de datos con pestañas, filtro de errores, buscar y reemplazar, columnas ordenables y opción de pedir una revisión manual",
         's03.d3.fig.cap': "La revisión de datos: pestañas por hoja del Excel, “Mostrar solo errores”, buscar y reemplazar, añadir recargos y, abajo, la opción de pedir una revisión manual.",
-        's03.d3.challenge': "Revisar miles de filas y varias pestañas en una interfaz web.",
-        's03.d3.decision': "Diseñé una tabla con la misma estructura que su Excel, con pestañas, filtros y buscar y reemplazar.",
-        's03.d3.why': "Ya trabajan así cada día, así que hay poco que aprender y los errores aparecen ya señalados. Partir de la tabla de Ant Design también facilitaba el desarrollo.",
         's03.d3.title': "Revisar en una tabla que se parece a su Excel",
+        's03.d3.body': "Diseñé la revisión como una tabla con la misma estructura que su Excel: pestañas, columnas, filtros y buscar y reemplazar. Es como ya trabajan a diario, así que apenas hay nada nuevo que aprender, y los errores aparecen ya señalados.",
         's03.d4.fig.alt': "Fila con un valor erróneo marcado en rojo y un desplegable para elegir el transportista correcto",
         's03.d4.fig.cap': "Un error marcado en su fila: el valor aparece en rojo y se corrige desde un desplegable, sin salir de la tabla.",
-        's03.d4.challenge': "Un archivo no podía avanzar hasta estar 100% correcto.",
-        's03.d4.decision': "Marqué los errores en la celda para corregirlos allí mismo, con un filtro «Mostrar solo errores» y la opción de pedir una revisión manual.",
-        's03.d4.why': "Exigir perfección devolvía el trabajo al soporte. Así el usuario resuelve la mayoría de casos solo y tiene una salida para el resto.",
         's03.d4.title': "Errores que se ven, pero no bloquean",
-        's03.d5.challenge': "Aplicar cambios automáticos sin revisión sobre precios era arriesgado.",
-        's03.d5.decision': "La IA señala los errores, pero es el usuario quien revisa, corrige y confirma la subida.",
-        's03.d5.why': "En precios, cada error tiene un coste real, así que la última palabra la tiene quien conoce las tarifas. Se automatiza la búsqueda de errores sin quitarle el control.",
+        's03.d4.body': "Antes, un archivo no podía avanzar hasta estar perfecto. Ahora los errores se marcan en la celda y se corrigen allí mismo, con un filtro para ver solo los que fallan. Si el usuario no puede resolver algo, puede pedir una revisión manual.",
         's03.d5.title': "Automatizar sin quitar el control",
+        's03.d5.body': "La IA busca y señala los errores, pero es el usuario quien los revisa, los corrige y confirma la subida. Con precios, cada error tiene un coste real, así que la última palabra la tiene quien conoce las tarifas.",
         's03.oos.title': "Lo que quedó fuera de esta versión",
         's03.oos.intro': "Por la urgencia del proyecto, varias ideas que salieron durante el diseño quedaron fuera de la primera versión:",
         's03.oos.1': "Guardar como borrador.",
@@ -959,34 +942,22 @@
         's03.map.alt': "Full flow map: file selection and processing, data review, adding to the database and the edit page, with annotated scenarios",
         's03.map.cap': "Flow map with the scenarios I agreed with engineering along the way, including error cases.",
         's03.map.open': "View full size ↗",
-        's03.d1.challenge': "One form mixed file details, upload and submission, and the review came after the rates were already in the system.",
-        's03.d1.decision': "I split the process into stages: upload, process, review, add and edit.",
-        's03.d1.why': "The system works without blocking the user, and the review happens before, not after. Each step has one goal, and users always know where their file is.",
-        's03.did.h': "What I did",
-        's03.why.h': "Why",
         's03.d1.title': "A staged flow, not a form",
+        's03.d1.body': "I split the upload into clear steps: upload the file, process it, review it, add it and, if needed, edit it later. That way the review happens before the rates enter the system, and users always know where their file stands.",
         's03.d2.fig.alt': "Files page with the upload banner at 75% and the file list with statuses",
         's03.d2.fig.cap': "The banner shows progress while the user keeps navigating. The list reflects each file’s status: completed, pending or needs attention.",
-        's03.d2.challenge': "Processing a large file took time, and processing was in beta.",
-        's03.d2.decision': "I designed processing to run in the background, with a progress banner and each file’s status in the list.",
-        's03.d2.why': "I couldn’t make the system faster, but I could stop the wait from blocking: users keep working and can even upload another file.",
         's03.d2.title': "Processing in the background",
+        's03.d2.body': "Since processing a large file took time, I made it happen in the background. A banner shows progress and the list shows each file’s status, so users can keep working or upload another file while they wait.",
         's03.d3.fig.alt': "Data review screen with tabs, error filter, find and replace, sortable columns and an option to request a manual review",
         's03.d3.fig.cap': "The data review: tabs per Excel sheet, “Show only errors”, find and replace, add surcharges and, at the bottom, the option to request a manual review.",
-        's03.d3.challenge': "Reviewing thousands of rows and several tabs in a web interface.",
-        's03.d3.decision': "I designed a table with the same structure as their Excel file, with tabs, filters and find and replace.",
-        's03.d3.why': "It’s how they already work every day, so there’s little to learn and errors show up already flagged. Building on the Ant Design table also made development easier.",
         's03.d3.title': "Reviewing in a table that looks like their spreadsheet",
+        's03.d3.body': "I designed the review as a table with the same structure as their Excel file: tabs, columns, filters and find and replace. It’s how they already work every day, so there’s little new to learn, and errors show up already flagged.",
         's03.d4.fig.alt': "Row with an incorrect value marked in red and a dropdown to pick the right carrier",
         's03.d4.fig.cap': "An error marked on its row: the value shows in red and is fixed from a dropdown, without leaving the table.",
-        's03.d4.challenge': "A file couldn’t move forward until it was 100% correct.",
-        's03.d4.decision': "I marked errors on the cell so they could be fixed right there, with a “Show only errors” filter and the option to request a manual review.",
-        's03.d4.why': "Demanding perfection pushed the work back to support. This way users solve most cases on their own and have a way out for the rest.",
         's03.d4.title': "Errors that are visible, but don’t block",
-        's03.d5.challenge': "Applying automatic changes to prices without review was risky.",
-        's03.d5.decision': "The AI flags errors, but it’s the user who reviews, fixes and confirms the upload.",
-        's03.d5.why': "With prices, every error has a real cost, so the last word belongs to whoever knows the rates. Finding errors is automated without taking control away from them.",
+        's03.d4.body': "Before, a file couldn’t move forward until it was perfect. Now errors are marked on the cell and fixed right there, with a filter to see only the failing ones. If users can’t solve something, they can request a manual review.",
         's03.d5.title': "Automating without taking away control",
+        's03.d5.body': "The AI finds and flags errors, but it’s the user who reviews them, fixes them and confirms the upload. With prices, every error has a real cost, so the last word belongs to whoever knows the rates.",
         's03.oos.title': "What was left out of this version",
         's03.oos.intro': "Because of the project’s urgency, several ideas that came up during design were left out of the first version:",
         's03.oos.1': "Save as draft.",
