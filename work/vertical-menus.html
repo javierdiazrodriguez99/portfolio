@@ -547,8 +547,21 @@
     <section id="s04" class="max-w-[1680px] mx-auto px-6 sm:px-16 py-12 md:py-20">
       <h2 class="reveal t-h2 mb-4 md:mb-6"><span class="text-latte-dark mr-3 md:mr-4" aria-hidden="true">06</span><span data-i18n="s04.heading">Cómo tomó forma la interacción final</span></h2>
       <div class="reveal mb-6 md:mb-8">
-        <h3 class="t-h4 t-medium mb-3" data-i18n="states.h">Estados del menú</h3>
-        <div class="t-p text-slate" data-i18n="states.p"><ul class="list-disc pl-5 space-y-2"><li><strong class="font-medium text-ink">Por defecto:</strong> plegado a iconos, para dejar todo el ancho al contenido.</li><li><strong class="font-medium text-ink">Abierto:</strong> al pasar el ratón o pulsar, aparecen los nombres y el elemento activo apunta a su submenú.</li><li><strong class="font-medium text-ink">Cerrado:</strong> al apartar el ratón o volver a pulsar.</li></ul></div>
+        <h3 class="t-h4 t-medium" data-i18n="states.h">Estados del menú</h3>
+      </div>
+      <div class="reveal grid md:grid-cols-3 gap-4 md:gap-6 mb-10 md:mb-16">
+        <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
+          <h4 class="t-h4 t-medium mb-3" data-i18n="states.s1.h">Por defecto</h4>
+          <p class="t-p text-slate" data-i18n="states.s1.p">Plegado a iconos, para dejar todo el ancho al contenido.</p>
+        </div>
+        <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
+          <h4 class="t-h4 t-medium mb-3" data-i18n="states.s2.h">Abierto</h4>
+          <p class="t-p text-slate" data-i18n="states.s2.p">Al pasar el ratón o pulsar, aparecen los nombres y el elemento activo apunta a su submenú.</p>
+        </div>
+        <div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8">
+          <h4 class="t-h4 t-medium mb-3" data-i18n="states.s3.h">Cerrado</h4>
+          <p class="t-p text-slate" data-i18n="states.s3.p">Al apartar el ratón o volver a pulsar.</p>
+        </div>
       </div>
       <div id="level1-carousel" class="reveal group relative aspect-[16/9] rounded-2xl overflow-hidden bg-[#E1E1E1]">
         <div id="level1-carousel-track" class="flex h-full transition-transform duration-500 ease-out">
@@ -677,7 +690,12 @@
         'fx.what.p': "Freightos es una empresa tecnológica cotizada en Nasdaq (ticker: CRGO) que opera un mercado digital y software para cotizar, reservar, pagar y gestionar envíos de carga internacional.",
         'fx.role.h': "Mi papel en la empresa",
         'fx.role.p': "Estuve 4 años en Freightos: empecé como UX Intern y terminé como Product Designer. Trabajaba principalmente en <a href=\"https://www.freightos.com/forwarders/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-ink underline decoration-ink/30 underline-offset-4 hover:decoration-ink transition-colors\">Freightos for Freight Forwarders</a>, los productos pensados para los freight forwarders.",
-        'states.p': `<ul class="list-disc pl-5 space-y-2"><li><strong class="font-medium text-ink">Por defecto:</strong> plegado a iconos, para dejar todo el ancho al contenido.</li><li><strong class="font-medium text-ink">Abierto:</strong> al pasar el ratón o pulsar, aparecen los nombres y el elemento activo apunta a su submenú.</li><li><strong class="font-medium text-ink">Cerrado:</strong> al apartar el ratón o volver a pulsar.</li></ul>`,
+        'states.s1.h': `Por defecto`,
+        'states.s1.p': `Plegado a iconos, para dejar todo el ancho al contenido.`,
+        'states.s2.h': `Abierto`,
+        'states.s2.p': `Al pasar el ratón o pulsar, aparecen los nombres y el elemento activo apunta a su submenú.`,
+        'states.s3.h': `Cerrado`,
+        'states.s3.p': `Al apartar el ratón o volver a pulsar.`,
         'states.h': `Estados del menú`,
         'flows.heading': `Flujos y casos límite del menú`,
         'flows.eyebrow': `Flujos del menú`,
@@ -854,7 +872,12 @@
         'fx.what.p': "Freightos is a Nasdaq-listed technology company (ticker: CRGO) that runs a digital marketplace and software to quote, book, pay for and manage international freight shipments.",
         'fx.role.h': "My role at the company",
         'fx.role.p': "I spent 4 years at Freightos: I started as a UX Intern and ended up as a Product Designer. I worked mainly on <a href=\"https://www.freightos.com/forwarders/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-ink underline decoration-ink/30 underline-offset-4 hover:decoration-ink transition-colors\">Freightos for Freight Forwarders</a>, the products built for freight forwarders.",
-        'states.p': `<ul class="list-disc pl-5 space-y-2"><li><strong class="font-medium text-ink">Default:</strong> collapsed to icons, so content gets the full width.</li><li><strong class="font-medium text-ink">Open:</strong> on hover or click, labels appear and the active item points to its submenu.</li><li><strong class="font-medium text-ink">Close:</strong> move the pointer away or click again.</li></ul>`,
+        'states.s1.h': `Default`,
+        'states.s1.p': `Collapsed to icons, so content gets the full width.`,
+        'states.s2.h': `Open`,
+        'states.s2.p': `On hover or click, labels appear and the active item points to its submenu.`,
+        'states.s3.h': `Close`,
+        'states.s3.p': `Move the pointer away or click again.`,
         'states.h': `Menu states`,
         'flows.heading': `Menu flows and edge cases`,
         'flows.eyebrow': `Menu flows`,
