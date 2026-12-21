@@ -436,12 +436,11 @@
 
       <article class="border-t border-ink/10 pt-10 md:pt-14 mt-10 md:mt-14">
         <div class="reveal">
-          <h3 class="t-h4 t-medium mb-3" data-i18n="s03.d1.title">Un flujo por etapas, no un formulario</h3>
+          <div class="flex items-center gap-3 mb-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">1</span><h3 class="t-h4 t-medium" data-i18n="s03.d1.title">Un flujo por etapas, no un formulario</h3></div>
           <p class="t-p text-slate" data-i18n="s03.d1.challenge">Un solo formulario mezclaba datos, subida y envío, y la revisión llegaba cuando las tarifas ya estaban en el sistema.</p>
-          <p class="t-p text-slate mt-3" data-i18n="s03.d1.decision"><strong class="font-medium text-ink">Qué hice:</strong> Dividí el proceso en etapas: subir, procesar, revisar, añadir y editar.</p>
-          <p class="t-p text-slate mt-3" data-i18n="s03.d1.why"><strong class="font-medium text-ink">Por qué:</strong> Así el sistema trabaja sin bloquear al usuario y la revisión ocurre antes, no después. Cada paso tiene un objetivo y el usuario sabe siempre dónde está su archivo.</p>
+          <div class="grid md:grid-cols-2 gap-4 md:gap-6 mt-6"><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.did.h">Qué hice</h4><p class="t-p text-slate" data-i18n="s03.d1.decision">Dividí el proceso en etapas: subir, procesar, revisar, añadir y editar.</p></div><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.why.h">Por qué</h4><p class="t-p text-slate" data-i18n="s03.d1.why">Así el sistema trabaja sin bloquear al usuario y la revisión ocurre antes, no después. Cada paso tiene un objetivo y el usuario sabe siempre dónde está su archivo.</p></div></div>
         </div>
-        <ol class="reveal flex flex-wrap items-center gap-x-2 gap-y-3 mt-10 md:mt-14" aria-label="Flujo"><li class="rounded-full border border-ink/15 bg-paper px-4 py-2 t-s text-ink" data-i18n="s03.flow.1">Página de archivos</li><li aria-hidden="true" class="text-latte-dark">→</li><li class="rounded-full border border-ink/15 bg-paper px-4 py-2 t-s text-ink" data-i18n="s03.flow.2">Subida</li><li aria-hidden="true" class="text-latte-dark">→</li><li class="rounded-full border border-ink/15 bg-paper px-4 py-2 t-s text-ink" data-i18n="s03.flow.3">Procesamiento</li><li aria-hidden="true" class="text-latte-dark">→</li><li class="rounded-full border border-ink/15 bg-paper px-4 py-2 t-s text-ink" data-i18n="s03.flow.4">Revisión de datos</li><li aria-hidden="true" class="text-latte-dark">→</li><li class="rounded-full border border-ink/15 bg-paper px-4 py-2 t-s text-ink" data-i18n="s03.flow.5">Añadir a la base de datos</li><li aria-hidden="true" class="text-latte-dark">→</li><li class="rounded-full border border-ink/15 bg-paper px-4 py-2 t-s text-ink" data-i18n="s03.flow.6">Edición posterior</li></ol><figure class="reveal mt-8 md:mt-10">
+        <figure class="reveal mt-10 md:mt-14">
           <div class="rounded-2xl overflow-hidden bg-[#FAFAFA] border border-ink/[0.06] p-2 sm:p-4 md:p-6">
             <img src="wizard-rate-management-validation-1.webp" loading="lazy" data-i18n="s03.map.alt" data-i18n-attr="alt" alt="Mapa completo del flujo: selección y procesamiento del archivo, revisión de datos, añadido a la base de datos y página de edición, con los escenarios anotados" class="block w-full h-auto">
           </div>
@@ -454,10 +453,9 @@
 
       <article class="border-t border-ink/10 pt-10 md:pt-14 mt-10 md:mt-14">
         <div class="reveal">
-          <h3 class="t-h4 t-medium mb-3" data-i18n="s03.d2.title">Procesar en segundo plano</h3>
+          <div class="flex items-center gap-3 mb-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">2</span><h3 class="t-h4 t-medium" data-i18n="s03.d2.title">Procesar en segundo plano</h3></div>
           <p class="t-p text-slate" data-i18n="s03.d2.challenge">Procesar un archivo grande tardaba, y el procesamiento estaba en beta.</p>
-          <p class="t-p text-slate mt-3" data-i18n="s03.d2.decision"><strong class="font-medium text-ink">Qué hice:</strong> Diseñé el procesamiento en segundo plano, con un banner de progreso y el estado de cada archivo en la lista.</p>
-          <p class="t-p text-slate mt-3" data-i18n="s03.d2.why"><strong class="font-medium text-ink">Por qué:</strong> No podía acelerar el sistema, pero sí evitar que la espera bloqueara: el usuario sigue trabajando e incluso puede subir otro archivo.</p>
+          <div class="grid md:grid-cols-2 gap-4 md:gap-6 mt-6"><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.did.h">Qué hice</h4><p class="t-p text-slate" data-i18n="s03.d2.decision">Diseñé el procesamiento en segundo plano, con un banner de progreso y el estado de cada archivo en la lista.</p></div><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.why.h">Por qué</h4><p class="t-p text-slate" data-i18n="s03.d2.why">No podía acelerar el sistema, pero sí evitar que la espera bloqueara: el usuario sigue trabajando e incluso puede subir otro archivo.</p></div></div>
         </div>
         <!-- TODO: en Figma, "Notifying processing while user is navigating" está marcado como OUT OF SCOPE, pero existe el toast de éxito (upload-5). Confirmar qué aviso llegó a producción. -->
         <figure class="reveal mt-10 md:mt-14">
@@ -470,10 +468,9 @@
 
       <article class="border-t border-ink/10 pt-10 md:pt-14 mt-10 md:mt-14">
         <div class="reveal">
-          <h3 class="t-h4 t-medium mb-3" data-i18n="s03.d3.title">Revisar en una tabla que se parece a su Excel</h3>
+          <div class="flex items-center gap-3 mb-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">3</span><h3 class="t-h4 t-medium" data-i18n="s03.d3.title">Revisar en una tabla que se parece a su Excel</h3></div>
           <p class="t-p text-slate" data-i18n="s03.d3.challenge">Revisar miles de filas y varias pestañas en una interfaz web.</p>
-          <p class="t-p text-slate mt-3" data-i18n="s03.d3.decision"><strong class="font-medium text-ink">Qué hice:</strong> Diseñé una tabla con la misma estructura que su Excel, con pestañas, filtros y buscar y reemplazar.</p>
-          <p class="t-p text-slate mt-3" data-i18n="s03.d3.why"><strong class="font-medium text-ink">Por qué:</strong> Ya trabajan así cada día, así que hay poco que aprender y los errores aparecen ya señalados. Partir de la tabla de Ant Design también facilitaba el desarrollo.</p>
+          <div class="grid md:grid-cols-2 gap-4 md:gap-6 mt-6"><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.did.h">Qué hice</h4><p class="t-p text-slate" data-i18n="s03.d3.decision">Diseñé una tabla con la misma estructura que su Excel, con pestañas, filtros y buscar y reemplazar.</p></div><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.why.h">Por qué</h4><p class="t-p text-slate" data-i18n="s03.d3.why">Ya trabajan así cada día, así que hay poco que aprender y los errores aparecen ya señalados. Partir de la tabla de Ant Design también facilitaba el desarrollo.</p></div></div>
         </div>
         <figure class="reveal mt-10 md:mt-14">
         <div class="rounded-2xl overflow-hidden bg-[#FAFAFA] border border-ink/[0.06] p-3 sm:p-6 md:p-10">
@@ -485,10 +482,9 @@
 
       <article class="border-t border-ink/10 pt-10 md:pt-14 mt-10 md:mt-14">
         <div class="reveal">
-          <h3 class="t-h4 t-medium mb-3" data-i18n="s03.d4.title">Errores que se ven, pero no bloquean</h3>
+          <div class="flex items-center gap-3 mb-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">4</span><h3 class="t-h4 t-medium" data-i18n="s03.d4.title">Errores que se ven, pero no bloquean</h3></div>
           <p class="t-p text-slate" data-i18n="s03.d4.challenge">Un archivo no podía avanzar hasta estar 100% correcto.</p>
-          <p class="t-p text-slate mt-3" data-i18n="s03.d4.decision"><strong class="font-medium text-ink">Qué hice:</strong> Marqué los errores en la celda para corregirlos allí mismo, con un filtro «Mostrar solo errores» y la opción de pedir una revisión manual.</p>
-          <p class="t-p text-slate mt-3" data-i18n="s03.d4.why"><strong class="font-medium text-ink">Por qué:</strong> Exigir perfección devolvía el trabajo al soporte. Así el usuario resuelve la mayoría de casos solo y tiene una salida para el resto.</p>
+          <div class="grid md:grid-cols-2 gap-4 md:gap-6 mt-6"><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.did.h">Qué hice</h4><p class="t-p text-slate" data-i18n="s03.d4.decision">Marqué los errores en la celda para corregirlos allí mismo, con un filtro «Mostrar solo errores» y la opción de pedir una revisión manual.</p></div><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.why.h">Por qué</h4><p class="t-p text-slate" data-i18n="s03.d4.why">Exigir perfección devolvía el trabajo al soporte. Así el usuario resuelve la mayoría de casos solo y tiene una salida para el resto.</p></div></div>
         </div>
         <figure class="reveal mt-10 md:mt-14">
         <div class="rounded-2xl overflow-hidden bg-[#FAFAFA] border border-ink/[0.06] ">
@@ -500,10 +496,9 @@
 
       <article class="border-t border-ink/10 pt-10 md:pt-14 mt-10 md:mt-14">
         <div class="reveal">
-          <h3 class="t-h4 t-medium mb-3" data-i18n="s03.d5.title">Automatizar sin quitar el control</h3>
+          <div class="flex items-center gap-3 mb-3"><span class="w-7 h-7 rounded-full bg-latte text-ink t-h5 flex items-center justify-center shrink-0" aria-hidden="true">5</span><h3 class="t-h4 t-medium" data-i18n="s03.d5.title">Automatizar sin quitar el control</h3></div>
           <p class="t-p text-slate" data-i18n="s03.d5.challenge">Aplicar cambios automáticos sin revisión sobre precios era arriesgado.</p>
-          <p class="t-p text-slate mt-3" data-i18n="s03.d5.decision"><strong class="font-medium text-ink">Qué hice:</strong> La IA señala los errores, pero es el usuario quien revisa, corrige y confirma la subida.</p>
-          <p class="t-p text-slate mt-3" data-i18n="s03.d5.why"><strong class="font-medium text-ink">Por qué:</strong> En precios, cada error tiene un coste real, así que la última palabra la tiene quien conoce las tarifas. Se automatiza la búsqueda de errores sin quitarle el control.</p>
+          <div class="grid md:grid-cols-2 gap-4 md:gap-6 mt-6"><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.did.h">Qué hice</h4><p class="t-p text-slate" data-i18n="s03.d5.decision">La IA señala los errores, pero es el usuario quien revisa, corrige y confirma la subida.</p></div><div class="rounded-2xl border border-ink/15 bg-paper p-6 md:p-8"><h4 class="t-h4 t-medium mb-3" data-i18n="s03.why.h">Por qué</h4><p class="t-p text-slate" data-i18n="s03.d5.why">En precios, cada error tiene un coste real, así que la última palabra la tiene quien conoce las tarifas. Se automatiza la búsqueda de errores sin quitarle el control.</p></div></div>
         </div>
         
         <div class="reveal mt-10 md:mt-14">
@@ -870,36 +865,32 @@
         's02.carousel.alt1': "Flujo de rellenado automático de un proyecto anterior (Autofill Units)",
         's02.carousel.alt2': "Referencias de estados de subida correcta, borrado masivo y selección masiva",
         's02.carousel.cap': "Patrones de proyectos anteriores que usé como punto de partida: un flujo de rellenado automático y los estados de subida correcta, borrado masivo y selección masiva.",
-        's03.flow.1': "Página de archivos",
-        's03.flow.2': "Subida",
-        's03.flow.3': "Procesamiento",
-        's03.flow.4': "Revisión de datos",
-        's03.flow.5': "Añadir a la base de datos",
-        's03.flow.6': "Edición posterior",
         's03.map.alt': "Mapa completo del flujo: selección y procesamiento del archivo, revisión de datos, añadido a la base de datos y página de edición, con los escenarios anotados",
         's03.map.cap': "Mapa del flujo con los escenarios que fui acordando con el equipo técnico, incluidos los casos de error.",
         's03.map.open': "Ver a tamaño completo ↗",
         's03.d1.challenge': "Un solo formulario mezclaba datos, subida y envío, y la revisión llegaba cuando las tarifas ya estaban en el sistema.",
-        's03.d1.decision': "<strong class=\"font-medium text-ink\">Qué hice:</strong> Dividí el proceso en etapas: subir, procesar, revisar, añadir y editar.",
-        's03.d1.why': "<strong class=\"font-medium text-ink\">Por qué:</strong> Así el sistema trabaja sin bloquear al usuario y la revisión ocurre antes, no después. Cada paso tiene un objetivo y el usuario sabe siempre dónde está su archivo.",
+        's03.d1.decision': "Dividí el proceso en etapas: subir, procesar, revisar, añadir y editar.",
+        's03.d1.why': "Así el sistema trabaja sin bloquear al usuario y la revisión ocurre antes, no después. Cada paso tiene un objetivo y el usuario sabe siempre dónde está su archivo.",
+        's03.did.h': "Qué hice",
+        's03.why.h': "Por qué",
         's03.d1.title': "Un flujo por etapas, no un formulario",
         's03.d2.fig.alt': "Página de archivos con el banner de subida al 75% y la lista de archivos con sus estados",
         's03.d2.fig.cap': "El banner muestra el progreso mientras el usuario sigue navegando. La lista refleja el estado de cada archivo: completado, pendiente o necesita atención.",
         's03.d2.challenge': "Procesar un archivo grande tardaba, y el procesamiento estaba en beta.",
-        's03.d2.decision': "<strong class=\"font-medium text-ink\">Qué hice:</strong> Diseñé el procesamiento en segundo plano, con un banner de progreso y el estado de cada archivo en la lista.",
-        's03.d2.why': "<strong class=\"font-medium text-ink\">Por qué:</strong> No podía acelerar el sistema, pero sí evitar que la espera bloqueara: el usuario sigue trabajando e incluso puede subir otro archivo.",
+        's03.d2.decision': "Diseñé el procesamiento en segundo plano, con un banner de progreso y el estado de cada archivo en la lista.",
+        's03.d2.why': "No podía acelerar el sistema, pero sí evitar que la espera bloqueara: el usuario sigue trabajando e incluso puede subir otro archivo.",
         's03.d2.title': "Procesar en segundo plano",
         's03.d3.fig.alt': "Pantalla de revisión de datos con pestañas, filtro de errores, buscar y reemplazar, columnas ordenables y opción de pedir una revisión manual",
         's03.d3.fig.cap': "La revisión de datos: pestañas por hoja del Excel, “Mostrar solo errores”, buscar y reemplazar, añadir recargos y, abajo, la opción de pedir una revisión manual.",
         's03.d3.challenge': "Revisar miles de filas y varias pestañas en una interfaz web.",
-        's03.d3.decision': "<strong class=\"font-medium text-ink\">Qué hice:</strong> Diseñé una tabla con la misma estructura que su Excel, con pestañas, filtros y buscar y reemplazar.",
-        's03.d3.why': "<strong class=\"font-medium text-ink\">Por qué:</strong> Ya trabajan así cada día, así que hay poco que aprender y los errores aparecen ya señalados. Partir de la tabla de Ant Design también facilitaba el desarrollo.",
+        's03.d3.decision': "Diseñé una tabla con la misma estructura que su Excel, con pestañas, filtros y buscar y reemplazar.",
+        's03.d3.why': "Ya trabajan así cada día, así que hay poco que aprender y los errores aparecen ya señalados. Partir de la tabla de Ant Design también facilitaba el desarrollo.",
         's03.d3.title': "Revisar en una tabla que se parece a su Excel",
         's03.d4.fig.alt': "Fila con un valor erróneo marcado en rojo y un desplegable para elegir el transportista correcto",
         's03.d4.fig.cap': "Un error marcado en su fila: el valor aparece en rojo y se corrige desde un desplegable, sin salir de la tabla.",
         's03.d4.challenge': "Un archivo no podía avanzar hasta estar 100% correcto.",
-        's03.d4.decision': "<strong class=\"font-medium text-ink\">Qué hice:</strong> Marqué los errores en la celda para corregirlos allí mismo, con un filtro «Mostrar solo errores» y la opción de pedir una revisión manual.",
-        's03.d4.why': "<strong class=\"font-medium text-ink\">Por qué:</strong> Exigir perfección devolvía el trabajo al soporte. Así el usuario resuelve la mayoría de casos solo y tiene una salida para el resto.",
+        's03.d4.decision': "Marqué los errores en la celda para corregirlos allí mismo, con un filtro «Mostrar solo errores» y la opción de pedir una revisión manual.",
+        's03.d4.why': "Exigir perfección devolvía el trabajo al soporte. Así el usuario resuelve la mayoría de casos solo y tiene una salida para el resto.",
         's03.d4.title': "Errores que se ven, pero no bloquean",
         's03.pipe.user': "Usuario",
         's03.pipe.system': "Sistema",
@@ -918,8 +909,8 @@
         's03.pipe.label': "Quién hace qué",
         's03.pipe.note': "Mi trabajo no fue el modelo de análisis, sino cómo se presentan sus resultados y qué puede hacer el usuario con ellos.",
         's03.d5.challenge': "Aplicar cambios automáticos sin revisión sobre precios era arriesgado.",
-        's03.d5.decision': "<strong class=\"font-medium text-ink\">Qué hice:</strong> La IA señala los errores, pero es el usuario quien revisa, corrige y confirma la subida.",
-        's03.d5.why': "<strong class=\"font-medium text-ink\">Por qué:</strong> En precios, cada error tiene un coste real, así que la última palabra la tiene quien conoce las tarifas. Se automatiza la búsqueda de errores sin quitarle el control.",
+        's03.d5.decision': "La IA señala los errores, pero es el usuario quien revisa, corrige y confirma la subida.",
+        's03.d5.why': "En precios, cada error tiene un coste real, así que la última palabra la tiene quien conoce las tarifas. Se automatiza la búsqueda de errores sin quitarle el control.",
         's03.d5.title': "Automatizar sin quitar el control",
         's03.oos.title': "Lo que quedó fuera de esta versión",
         's03.oos.intro': "Por la urgencia del proyecto, varias ideas que salieron durante el diseño quedaron fuera de la primera versión:",
@@ -1106,36 +1097,32 @@
         's02.carousel.alt1': "Automatic fill flow from a previous project (Autofill Units)",
         's02.carousel.alt2': "References for upload success, bulk delete and bulk selection states",
         's02.carousel.cap': "Patterns from previous projects I used as a starting point: an automatic fill flow and the states for upload success, bulk delete and bulk selection.",
-        's03.flow.1': "Files page",
-        's03.flow.2': "Upload",
-        's03.flow.3': "Processing",
-        's03.flow.4': "Data review",
-        's03.flow.5': "Add to database",
-        's03.flow.6': "Edit later",
         's03.map.alt': "Full flow map: file selection and processing, data review, adding to the database and the edit page, with annotated scenarios",
         's03.map.cap': "Flow map with the scenarios I agreed with engineering along the way, including error cases.",
         's03.map.open': "View full size ↗",
         's03.d1.challenge': "One form mixed file details, upload and submission, and the review came after the rates were already in the system.",
-        's03.d1.decision': "<strong class=\"font-medium text-ink\">What I did:</strong> I split the process into stages: upload, process, review, add and edit.",
-        's03.d1.why': "<strong class=\"font-medium text-ink\">Why:</strong> The system works without blocking the user, and the review happens before, not after. Each step has one goal, and users always know where their file is.",
+        's03.d1.decision': "I split the process into stages: upload, process, review, add and edit.",
+        's03.d1.why': "The system works without blocking the user, and the review happens before, not after. Each step has one goal, and users always know where their file is.",
+        's03.did.h': "What I did",
+        's03.why.h': "Why",
         's03.d1.title': "A staged flow, not a form",
         's03.d2.fig.alt': "Files page with the upload banner at 75% and the file list with statuses",
         's03.d2.fig.cap': "The banner shows progress while the user keeps navigating. The list reflects each file’s status: completed, pending or needs attention.",
         's03.d2.challenge': "Processing a large file took time, and processing was in beta.",
-        's03.d2.decision': "<strong class=\"font-medium text-ink\">What I did:</strong> I designed processing to run in the background, with a progress banner and each file’s status in the list.",
-        's03.d2.why': "<strong class=\"font-medium text-ink\">Why:</strong> I couldn’t make the system faster, but I could stop the wait from blocking: users keep working and can even upload another file.",
+        's03.d2.decision': "I designed processing to run in the background, with a progress banner and each file’s status in the list.",
+        's03.d2.why': "I couldn’t make the system faster, but I could stop the wait from blocking: users keep working and can even upload another file.",
         's03.d2.title': "Processing in the background",
         's03.d3.fig.alt': "Data review screen with tabs, error filter, find and replace, sortable columns and an option to request a manual review",
         's03.d3.fig.cap': "The data review: tabs per Excel sheet, “Show only errors”, find and replace, add surcharges and, at the bottom, the option to request a manual review.",
         's03.d3.challenge': "Reviewing thousands of rows and several tabs in a web interface.",
-        's03.d3.decision': "<strong class=\"font-medium text-ink\">What I did:</strong> I designed a table with the same structure as their Excel file, with tabs, filters and find and replace.",
-        's03.d3.why': "<strong class=\"font-medium text-ink\">Why:</strong> It’s how they already work every day, so there’s little to learn and errors show up already flagged. Building on the Ant Design table also made development easier.",
+        's03.d3.decision': "I designed a table with the same structure as their Excel file, with tabs, filters and find and replace.",
+        's03.d3.why': "It’s how they already work every day, so there’s little to learn and errors show up already flagged. Building on the Ant Design table also made development easier.",
         's03.d3.title': "Reviewing in a table that looks like their spreadsheet",
         's03.d4.fig.alt': "Row with an incorrect value marked in red and a dropdown to pick the right carrier",
         's03.d4.fig.cap': "An error marked on its row: the value shows in red and is fixed from a dropdown, without leaving the table.",
         's03.d4.challenge': "A file couldn’t move forward until it was 100% correct.",
-        's03.d4.decision': "<strong class=\"font-medium text-ink\">What I did:</strong> I marked errors on the cell so they could be fixed right there, with a “Show only errors” filter and the option to request a manual review.",
-        's03.d4.why': "<strong class=\"font-medium text-ink\">Why:</strong> Demanding perfection pushed the work back to support. This way users solve most cases on their own and have a way out for the rest.",
+        's03.d4.decision': "I marked errors on the cell so they could be fixed right there, with a “Show only errors” filter and the option to request a manual review.",
+        's03.d4.why': "Demanding perfection pushed the work back to support. This way users solve most cases on their own and have a way out for the rest.",
         's03.d4.title': "Errors that are visible, but don’t block",
         's03.pipe.user': "User",
         's03.pipe.system': "System",
@@ -1154,8 +1141,8 @@
         's03.pipe.label': "Who does what",
         's03.pipe.note': "My work wasn’t the analysis model itself, but how its results are presented and what users can do with them.",
         's03.d5.challenge': "Applying automatic changes to prices without review was risky.",
-        's03.d5.decision': "<strong class=\"font-medium text-ink\">What I did:</strong> The AI flags errors, but it’s the user who reviews, fixes and confirms the upload.",
-        's03.d5.why': "<strong class=\"font-medium text-ink\">Why:</strong> With prices, every error has a real cost, so the last word belongs to whoever knows the rates. Finding errors is automated without taking control away from them.",
+        's03.d5.decision': "The AI flags errors, but it’s the user who reviews, fixes and confirms the upload.",
+        's03.d5.why': "With prices, every error has a real cost, so the last word belongs to whoever knows the rates. Finding errors is automated without taking control away from them.",
         's03.d5.title': "Automating without taking away control",
         's03.oos.title': "What was left out of this version",
         's03.oos.intro': "Because of the project’s urgency, several ideas that came up during design were left out of the first version:",
